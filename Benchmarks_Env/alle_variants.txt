@@ -1,0 +1,535 @@
+intel-oneapi-compilers
+  amd [false]                   false, true
+        Install AMD plugin for OneAPI
+
+    build_system [generic]        generic
+        Build systems supported by the package
+
+    envmods [true]                false, true
+        Toggles environment modifications
+
+    nvidia [false]                false, true
+        Install NVIDIA plugin for OneAPI
+
+
+
+gcc
+ binutils [false]                   false, true
+        Build via binutils
+
+    bootstrap [true]                   false, true
+        Enable 3-stage bootstrap
+
+    build_system [autotools]           autotools
+        Build systems supported by the package
+
+    build_type [RelWithDebInfo]        Debug, MinSizeRel, RelWithDebInfo,
+                                       Release
+        CMake-like build type. Debug: -O0 -g; Release: -O3; RelWithDebInfo:
+        -O2 -g; MinSizeRel: -Os
+
+    graphite [false]                   false, true
+        Enable Graphite loop optimizations (requires ISL)
+
+    languages [c,c++,fortran]          ada, brig, c, c++, d, fortran, go,
+                                       java, jit, lto, obj-c++, objc
+        Compilers and runtime libraries to build
+
+    mold [false]                       false, true
+      when @12:
+        Use mold as the linker by default
+
+    nvptx [false]                      false, true
+        Target nvptx offloading to NVIDIA GPUs
+
+    piclibs [false]                    false, true
+        Build PIC versions of libgfortran.a and libstdc++.a
+
+    profiled [false]                   false, true
+      when +bootstrap
+        Use Profile Guided Optimization
+
+    strip [false]                      false, true
+        Strip executables to reduce installation size
+
+
+llvm
+build_system [cmake]               cmake
+        Build systems supported by the package
+
+    build_type [Release]               Debug, MinSizeRel, RelWithDebInfo,
+                                       Release
+      when  build_system=cmake
+        CMake build type
+
+    clang [true]                       false, true
+        Build the LLVM C/C++/Objective-C compiler frontend
+
+    code_signing [false]               false, true
+      when +lldb platform=darwin
+        Enable code-signing on macOS
+
+    compiler-rt [runtime]              none, project, runtime
+        Build the LLVM compiler runtime, including sanitizers, either as a
+        runtime (with just-build Clang) or as a project (with the compiler in
+        use)
+
+    cuda [false]                       false, true
+        Build with CUDA
+
+    cuda_arch [none]                   none, 10, 100, 100a, 100f, 101, 101a,
+                                       101f, 103, 103a, 103f, 11, 110, 110a,
+                                       110f, 12, 120, 120a, 120f, 121, 121a,
+                                       121f, 13, 20, 21, 30, 32, 35, 37, 50,
+                                       52, 53, 60, 61, 62, 70, 72, 75, 80, 86,
+                                       87, 89, 90, 90a
+      when +cuda
+        CUDA architecture
+
+    flang [false]                      false, true
+        Build the LLVM Fortran compiler frontend
+
+    generator [ninja]                  none
+      when  build_system=cmake
+        the build system generator to use
+
+    gold [true]                        false, true
+        Add support for LTO with the gold linker plugin
+
+    ipo [false]                        false, true
+      when  build_system=cmake ^cmake@3.9:
+        CMake interprocedural optimization
+
+    libcxx [runtime]                   none, project, runtime
+        Build the LLVM C++ standard library either as a runtime (with just-
+        build Clang) or as a project (with the compiler in use)
+
+    libomp_tsan [false]                false, true
+      when @4:12
+        Build with OpenMP capable thread sanitizer
+
+    libomptarget [true]                false, true
+        Build the OpenMP offloading library
+
+    libomptarget_debug [false]         false, true
+        Allow debug output with the environment variable LIBOMPTARGET_DEBUG=1
+
+    libunwind [runtime]                none, project, runtime
+        Build the LLVM unwinder libraryeither as a runtime (with just-build
+        Clang) or as a project (with the compiler in use)
+
+    link_llvm_dylib [false]            false, true
+      when +llvm_dylib
+        Link LLVM tools against the LLVM shared library
+
+    lld [true]                         false, true
+        Build the LLVM linker
+
+    lldb [true]                        false, true
+        Build the LLVM debugger
+
+    llvm_dylib [true]                  false, true
+        Build a combined LLVM shared library with all components
+
+    lua [true]                         false, true
+        Enable lua scripting inside lldb
+
+    mlir [false]                       false, true
+      when @10:
+        Build with MLIR support
+
+    offload [true]                     false, true
+      when @19:
+        Build the Offload subproject
+
+    openmp [runtime]                   project, runtime
+        Build OpenMP either as a runtime (with just-build Clang) or as a
+        project (with the compiler in use)
+
+    polly [true]                       false, true
+        Build the LLVM polyhedral optimization plugin, only builds for 3.7.0+
+
+    python [false]                     false, true
+        Install python bindings
+
+    shlib_symbol_version [none]        none
+      when @13:
+        Add shared library symbol version
+
+    split_dwarf [false]                false, true
+        Build with split dwarf information
+
+    targets [all]                      none, aarch64, all, amdgpu, arm, avr,
+                                       bpf, cppbackend, hexagon, lanai, mips,
+                                       msp430, nvptx, powerpc, riscv, sparc,
+                                       systemz, webassembly, x86, xcore
+        What targets to build. Spack's target family is always added (e.g. X86
+        is automatically enabled when targeting znver2).
+
+    utils [false]                      false, true
+        Install utility binaries (FileCheck, etc.)
+
+    version_suffix [none]              none
+        Add a symbol suffix
+
+    z3 [false]                         false, true
+        Use Z3 for the clang static analyzer
+
+    zstd [false]                       false, true
+      when @15:
+        Enable zstd support for static analyzer / lld
+
+
+openmpi
+ amdgpu_target [none]               none, gfx1010, gfx1011, gfx1012,
+                                       gfx1013, gfx1030, gfx1031, gfx1032,
+                                       gfx1033, gfx1034, gfx1035, gfx1036,
+                                       gfx1100, gfx1101, gfx1102, gfx1103,
+                                       gfx701, gfx801, gfx802, gfx803, gfx900,
+                                       gfx900:xnack-, gfx902, gfx904, gfx906,
+                                       gfx906:xnack-, gfx908, gfx908:xnack-,
+                                       gfx909, gfx90a, gfx90a:xnack+,
+                                       gfx90a:xnack-, gfx90c, gfx940, gfx941,
+                                       gfx942
+      when +rocm
+        AMD GPU architecture
+
+    atomics [true]                     false, true
+        Enable built-in atomics
+
+    build_system [autotools]           autotools
+        Build systems supported by the package
+
+    cray-xpmem [false]                 false, true
+      when  fabrics=xpmem
+        use cray-xpmem instead of xpmem configure flag
+
+    cuda [false]                       false, true
+        Build with CUDA
+
+    cuda_arch [none]                   none, 10, 100, 100a, 100f, 101, 101a,
+                                       101f, 103, 103a, 103f, 11, 110, 110a,
+                                       110f, 12, 120, 120a, 120f, 121, 121a,
+                                       121f, 13, 20, 21, 30, 32, 35, 37, 50,
+                                       52, 53, 60, 61, 62, 70, 72, 75, 80, 86,
+                                       87, 89, 90, 90a
+      when +cuda
+        CUDA architecture
+
+    cxx [false]                        false, true
+      when @:4
+        Enable deprecated C++ MPI bindings
+
+    cxx_exceptions [false]             false, true
+      when @:4
+        Enable deprecated C++ exception support
+
+    debug [false]                      false, true
+      when  build_system=autotools
+        Make debug build
+
+    fabrics [none]                     none, auto, cma, fca, hcoll, knem, mxm,
+                                       ofi, psm, psm2, ucc, ucx, verbs, xpmem
+        List of fabrics that are enabled; 'auto' lets openmpi determine
+
+    fortran [true]                     false, true
+        Enable Fortran support
+
+    gpfs [false]                       false, true
+        Enable GPFS support
+
+    internal-hwloc [false]             false, true
+        Use internal hwloc
+
+    internal-libevent [false]          false, true
+        Use internal libevent
+
+    internal-pmix [false]              false, true
+      when @3:
+        Use internal pmix and prrte
+
+    ipv6 [false]                       false, true
+      when @4:
+        Enable IPv6 support
+
+    java [false]                       false, true
+      when @1.7.4:
+        Build Java support
+
+    legacylaunchers [false]            false, true
+      when @1.6:4 schedulers=slurm
+        Do not remove mpirun/mpiexec when building with slurm
+
+    lustre [false]                     false, true
+        Lustre filesystem library support
+
+    memchecker [false]                 false, true
+        Memchecker support for debugging [degrades performance]
+
+    openshmem [false]                  false, true
+        Enable building OpenSHMEM
+
+    orterunprefix [false]              false, true
+      when @1.3:4
+        Prefix Open MPI to PATH and LD_LIBRARY_PATH on local and remote hosts
+
+    pmi [false]                        false, true
+      when @1.5.5:4 schedulers=slurm
+        Enable PMI support
+
+    rocm [false]                       false, true
+        Enable ROCm support
+
+    romio [true]                       false, true
+      when @:5
+        Enable ROMIO support
+
+    romio [false]                      false, true
+      when @5:
+        Enable ROMIO support
+
+    romio-filesystem [none]            none, daos, gpfs, ime, lustre, nfs,
+                                       panfs, pvfs2, quobytefs, testfs, ufs,
+                                       xfs
+        Add the filesystem to romio
+
+    rsh [true]                         false, true
+        Enable rsh (openssh) process lifecycle management
+
+    schedulers [none]                  none, alps, auto, loadleveler, lsf,
+                                       sge, slurm, tm
+        List of schedulers for which support is enabled; 'auto' lets openmpi
+        determine
+
+    sqlite3 [false]                    false, true
+      when @1.7.3:1
+        Build SQLite3 support
+
+    static [false]                     false, true
+        Build static libraries
+
+    thread_multiple [false]            false, true
+      when @1.5.4:2
+        Enable MPI_THREAD_MULTIPLE support
+
+    two_level_namespace [false]        false, true
+        Build shared libraries and programs
+        built with the mpicc/mpifort/etc. compiler wrappers
+        with '-Wl,-commons,use_dylibs' and without
+        '-Wl,-flat_namespace'.
+
+    vt [true]                          false, true
+        Build VampirTrace support
+
+    wrapper-rpath [true]               false, true
+      when @1.7.4:
+        Enable rpath support in the wrappers
+
+
+
+mpich
+  amdgpu_target [none]            none, gfx1010, gfx1011, gfx1012, gfx1013,
+                                    gfx1030, gfx1031, gfx1032, gfx1033,
+                                    gfx1034, gfx1035, gfx1036, gfx1100,
+                                    gfx1101, gfx1102, gfx1103, gfx701, gfx801,
+                                    gfx802, gfx803, gfx900, gfx900:xnack-,
+                                    gfx902, gfx904, gfx906, gfx906:xnack-,
+                                    gfx908, gfx908:xnack-, gfx909, gfx90a,
+                                    gfx90a:xnack+, gfx90a:xnack-, gfx90c,
+                                    gfx940, gfx941, gfx942
+      when +rocm
+        AMD GPU architecture
+
+    argobots [false]                false, true
+        Enable Argobots support
+
+    build_system [autotools]        autotools
+        Build systems supported by the package
+
+    cuda [false]                    false, true
+        Build with CUDA
+
+    cuda_arch [none]                none, 10, 100, 100a, 100f, 101, 101a,
+                                    101f, 103, 103a, 103f, 11, 110, 110a,
+                                    110f, 12, 120, 120a, 120f, 121, 121a,
+                                    121f, 13, 20, 21, 30, 32, 35, 37, 50, 52,
+                                    53, 60, 61, 62, 70, 72, 75, 80, 86, 87,
+                                    89, 90, 90a
+      when +cuda
+        CUDA architecture
+
+    datatype-engine [auto]          auto, dataloop, yaksa
+      when @3.4:
+        controls the datatype engine to use
+
+    device [ch4]                    ch3, ch3:sock, ch4
+        Abstract Device Interface (ADI)
+        implementation. The ch4 device is in experimental state for versions
+        before 3.4.
+
+    fortran [true]                  false, true
+        Enable Fortran support
+
+    hcoll [false]                   false, true
+      when @3.3: device=ch4 netmod=ucx
+        Enable support for Mellanox HCOLL accelerated collective operations
+        library
+
+    hwloc [true]                    false, true
+        Use external hwloc package
+
+    hydra [true]                    false, true
+        Build the hydra process manager
+
+    level_zero [false]              false, true
+        Enable level zero support
+
+    libxml2 [true]                  false, true
+        Use libxml2 for XML support instead of the custom minimalistic
+        implementation
+
+    netmod [ofi]                    mxm, ofi, tcp, ucx
+        Network module. Only single netmod builds are
+        supported, and netmod is ignored if device is ch3:sock.
+
+    pci [true]                      false, true
+        Support analyzing devices on PCI bus
+
+    pmi [default]                   cray, default, pmi, pmi2, pmix
+        PMI interface.
+
+    rocm [false]                    false, true
+        Enable ROCm support
+
+    romio [true]                    false, true
+        Enable ROMIO MPI I/O implementation
+
+    slurm [false]                   false, true
+        Enable Slurm support
+
+    vci [false]                     false, true
+      when @4: device=ch4
+        Enable multiple VCI (virtual communication interface) critical
+        sections to improve performance of applications that do heavy
+        concurrent MPIcommunications. Set MPIR_CVAR_CH4_NUM_VCIS=<N> to enable
+        multiple vcis at runtime.
+
+    verbs [false]                   false, true
+        Build support for OpenFabrics verbs.
+
+    wrapperrpath [true]             false, true
+        Enable wrapper rpath
+
+    xpmem [false]                   false, true
+      when @3.4:
+        Enable XPMEM support
+
+
+
+
+mvapich
+  alloca [false]                  false, true
+        Use alloca to allocate temporary memory if available
+
+    build_system [autotools]        autotools
+        Build systems supported by the package
+
+    debug [false]                   false, true
+        Enable debug info and error messages at run-time
+
+    file_systems [auto]             auto, gpfs, lustre, nfs, ufs
+        List of the ROMIO file systems to activate
+
+    netmod [ofi]                    ofi, ucx
+        Select the netmod to be enabled for this build.For IB/RoCE systems,
+        use the ucx netmod, for interconnects supported by libfabrics, use the
+        ofi netmod. For more info, visit the homepage url.
+
+    process_managers [auto]         none, auto, gforker, hydra, remshell,
+                                    slurm
+        List of the process managers to activate
+
+    regcache [true]                 false, true
+        Enable memory registration cache
+
+    threads [multiple]              funneled, multiple, serialized, single
+        Control the level of thread support
+
+    wrapperrpath [true]             false, true
+        Enable wrapper rpath
+
+
+openblas
+ bignuma [false]                 false, true
+        Enable experimental support for up to 1024 CPUs/Cores and 128 numa
+        nodes
+
+    build_system [makefile]         cmake, makefile
+        Build systems supported by the package
+
+    build_type [Release]            Debug, MinSizeRel, RelWithDebInfo, Release
+      when  build_system=cmake
+        CMake build type
+
+    consistent_fpcsr [false]        false, true
+        Synchronize FP CSR between threads (x86/x86_64 only)
+
+    dynamic_dispatch [true]         false, true
+        Enable runtime cpu detection for best kernel selection
+
+    fortran [true]                  false, true
+      when @0.3.21:
+        w/o a Fortran compiler, OpenBLAS will build an f2c-converted LAPACK
+
+    generator [make]                none
+      when  build_system=cmake
+        the build system generator to use
+
+    ilp64 [false]                   false, true
+        Force 64-bit Fortran native integers
+
+    ipo [false]                     false, true
+      when  build_system=cmake ^cmake@3.9:
+        CMake interprocedural optimization
+
+    locking [true]                  false, true
+        Build with thread safety
+
+    pic [true]                      false, true
+        Build position independent code
+
+    shared [true]                   false, true
+        Build shared libraries
+
+    symbol_suffix [none]            none
+        Set a symbol suffix
+
+    threads [none]                  none, openmp, pthreads
+        Multithreading support
+
+
+intel-oneapi-mkl
+ build_system [generic]        generic
+        Build systems supported by the package
+
+    cluster [false]               false, true
+        Build with cluster support: scalapack, blacs, etc
+
+    envmods [true]                false, true
+        Toggles environment modifications
+
+    gfortran [false]              false, true
+        Compatibility with GNU Fortran
+
+    ilp64 [false]                 false, true
+        Build with ILP64 support
+
+    mpi_family [none]             none, mpich, openmpi
+        MPI family
+
+    shared [true]                 false, true
+        Builds shared library
+
+    threads [none]                none, openmp, tbb
+        Multithreading support
+

@@ -1,0 +1,14 @@
+flag,median_True,median_False,delta,n_true,n_false
+mpich_hwloc,101.03,31.98,69.05,37,4
+intel_envmods,101.8,100.08,1.71,10,6
+openblas_pic,32.2,31.92,0.28,25,4
+openblas_locking,32.2,31.94,0.26,27,2
+openblas_dynamic_dispatch,32.2,32.0,0.2,25,4
+openblas_fortran,32.2,32.0,0.2,25,4
+gcc_bootstrap,32.12,32.0,0.12,25,3
+mpich_wrapperrpath,100.66,100.71,-0.05,31,10
+gcc_strip,31.96,32.16,-0.2,8,20
+gcc_binutils,31.91,32.12,-0.21,3,25
+gcc_graphite,31.84,32.12,-0.28,1,27
+mkl_shared,101.6,102.17,-0.57,12,3
+mpich_vci,66.82,100.66,-33.84,4,37

@@ -1,0 +1,308 @@
+uid=492e75f8580e4192
+  specs:
+  - intel-oneapi-compilers+envmods
+  - mpich cflags=-O3 cppflags=-DNDEBUG cxxflags=-O3 ~hwloc+hydra~pci+romio~vci~wrapperrpath device=ch4 netmod=ucx pmi=pmi2 %oneapi@2025.3.1
+  - intel-oneapi-mkl cflags=-O3 cppflags=-DNDEBUG cxxflags=-O3 ~ilp64+shared mpi_family=mpich threads=openmp %oneapi@2025.3.1
+
+
+uid=d6e794ee5afc0d57
+  specs:
+  - intel-oneapi-compilers~envmods
+  - mpich cflags='-O3 -march=native' cxxflags='-O3 -march=native' fflags='-O3 -march=native' ~pci~verbs~wrapperrpath device=ch4 netmod=ucx pmi=pmi2 %oneapi@2025.3.1
+  - intel-oneapi-mkl cflags='-O3 -march=native' cxxflags='-O3 -march=native' fflags='-O3 -march=native' ~cluster+envmods~gfortran~ilp64 mpi_family=mpich threads=openmp %oneapi@2025.3.1
+
+
+uid=70274189ec08e4be
+  specs:
+  - gcc~binutils~mold~nvptx~strip build_system=autotools build_type=Release languages='c,c++,fortran'
+  - mpich cflags=-O2 cxxflags=-O2 +fortran+hwloc+hydra~pci~romio+vci~verbs device=ch4 netmod=ucx pmi=pmi2 %gcc@15.2.0
+  - openblas cflags=-O2 cxxflags=-O2 ~bignuma~consistent_fpcsr~dynamic_dispatch+fortran~ilp64~ipo+locking~pic+shared build_system=cmake symbol_suffix=none threads=openmp %gcc@15.2.0
+  
+uid=2a943cc7e593f553
+  specs:
+  - gcc+binutils+bootstrap~graphite~mold~nvptx~strip build_system=autotools build_type=Release languages='c,c++,fortran'
+  - mpich cflags=-O3 cxxflags=-O3 fflags=-O3 +fortran~hwloc+hydra~pci~romio+vci~wrapperrpath device=ch4 netmod=ofi %gcc@15.2.0
+  - openblas cflags=-O3 cxxflags=-O3 fflags=-O3 ~bignuma~consistent_fpcsr~dynamic_dispatch~fortran~ipo+shared build_type=Release symbol_suffix=none threads=openmp %gcc@15.2.0
+
+
+uid=1f952a48bae7d18c
+  specs:
+  - gcc+bootstrap~mold+strip build_system=autotools build_type=Release
+  - mpich cflags='-O3 -march=native' cxxflags='-O3 -march=native' ~hwloc+hydra~pci~romio~vci~verbs+wrapperrpath netmod=ofi pmi=pmi2 %gcc@15.2.0
+  - openblas cflags='-O3 -march=native' cxxflags='-O3 -march=native' ~consistent_fpcsr+fortran~ilp64~ipo~locking~pic+shared build_system=cmake build_type=Release symbol_suffix=none threads=openmp %gcc@15.2.0
+
+uid=492e75f8580e4192
+specs:
+  - intel-oneapi-compilers+envmods
+  - mpich cflags=-O3 cppflags=-DNDEBUG cxxflags=-O3 ~hwloc+hydra~pci+romio~vci~wrapperrpath device=ch4 netmod=ucx pmi=pmi2 %oneapi@2025.3.1
+  - intel-oneapi-mkl cflags=-O3 cppflags=-DNDEBUG cxxflags=-O3 ~ilp64+shared mpi_family=mpich threads=openmp %oneapi@2025.3.1
+
+uid=8ac04153366faeb2
+  specs:
+  - gcc+binutils~mold~nvptx~strip build_system=autotools build_type=Release languages='c,c++,fortran'
+  - mpich cflags=-O2 cxxflags=-O2 +fortran+hwloc+hydra+pci~romio+vci~verbs device=ch4 netmod=ucx pmi=pmi2 %gcc@15.2.0
+  - openblas cflags=-O2 cxxflags=-O2 ~bignuma~consistent_fpcsr~dynamic_dispatch+fortran~ilp64~ipo+locking~pic+shared build_system=cmake symbol_suffix=none threads=openmp %gcc@15.2.0
+
+uid=5a34c3650abd63e7
+  specs:
+  - gcc~bootstrap+graphite~mold~nvptx build_system=autotools build_type=Release languages='c,c++,fortran'
+  - mpich cflags=-O3 cppflags=-DNDEBUG cxxflags=-O3 +fortran+hwloc~pci~romio~vci~verbs+wrapperrpath device=ch4 netmod=ucx %gcc@15.2.0
+  - openblas cflags=-O3 cppflags=-DNDEBUG cxxflags=-O3 ~bignuma+fortran~ilp64~locking build_type=Release symbol_suffix=none threads=openmp %gcc@15.2.0
+
+uid=7ddace2f7a04b2a4
+  specs:
+  - intel-oneapi-compilers~envmods
+  - mpich cflags='-O3 -march=native' cxxflags='-O3 -march=native' fflags='-O3 -march=native' ~pci~verbs~wrapperrpath device=ch4 netmod=ucx pmi=pmi2 %oneapi@2025.3.1
+  - intel-oneapi-mkl cflags='-O3 -march=native' cxxflags='-O3 -march=native' fflags='-O3 -march=native' ~envmods~gfortran~ilp64 mpi_family=mpich threads=openmp %oneapi@2025.3.1
+
+uid=afd8f6a5012be038
+  specs:
+  - gcc+binutils+bootstrap~graphite~mold~nvptx+strip build_type=Release languages='c,c++,fortran'
+  - mpich cflags='-O2 -fPIC' cxxflags='-O2 -fPIC' ~hwloc+hydra~pci+vci~verbs device=ch4 netmod=ucx %gcc@15.2.0
+  - openblas cflags='-O2 -fPIC' cxxflags='-O2 -fPIC' ~bignuma~consistent_fpcsr~dynamic_dispatch~ilp64~ipo+locking~pic build_system=cmake build_type=Release threads=openmp %gcc@15.2.0
+
+uid=f8ef9ee0fc042622
+  specs:
+  - gcc+bootstrap+graphite~mold~nvptx~strip build_type=Release languages='c,c++,fortran'
+  - openmpi cflags='-O3 -march=native' cxxflags='-O3 -march=native' ~atomics+fortran+legacylaunchers~pmi+rsh~static~two_level_namespace~vt+wrapper-rpath fabrics=ucx %gcc@15.2.0
+  - openblas cflags='-O3 -march=native' cxxflags='-O3 -march=native' ~bignuma+fortran~ilp64~ipo~locking~pic+shared build_system=cmake build_type=Release symbol_suffix=none threads=openmp %gcc@15.2.0
+
+uid=f433366cd3c16f9c
+  specs:
+  - intel-oneapi-compilers+envmods
+  - openmpi cflags=-O3 cppflags=-DNDEBUG cxxflags=-O3 +atomics+fortran+pmi~romio~rsh~static~two_level_namespace~vt~wrapper-rpath fabrics=ucx %oneapi@2025.3.1
+  - intel-oneapi-mkl cflags=-O3 cppflags=-DNDEBUG cxxflags=-O3 +cluster~envmods~ilp64+shared mpi_family=openmpi threads=openmp %oneapi@2025.3.1
+
+uid=fa1b9d08ab6e8430
+  specs:
+  - intel-oneapi-compilers+envmods
+  - openmpi~atomics+pmi~romio~rsh~static~two_level_namespace~vt+wrapper-rpath %oneapi@2025.3.1
+  - intel-oneapi-mkl+cluster~envmods+gfortran~ilp64~shared mpi_family=openmpi %oneapi@2025.3.1
+  
+uid=ce5a3044d436ba88
+  specs:
+  - gcc~binutils~bootstrap~graphite~mold~nvptx~strip build_system=autotools build_type=Release languages='c,c++,fortran'
+  - openmpi cflags=-O3 cxxflags=-O3 fflags=-O3 ~atomics+pmi+rsh~static~wrapper-rpath fabrics=ucx %gcc@15.2.0
+  - openblas cflags=-O3 cxxflags=-O3 fflags=-O3 ~consistent_fpcsr~dynamic_dispatch~fortran~ilp64+locking+shared build_system=cmake build_type=Release threads=openmp %gcc@15.2.0
+
+uid=c7387c4c33e29813
+  specs:
+  - intel-oneapi-compilers~envmods
+  - openmpi cflags=-O3 cxxflags=-O3 fflags=-O3 ~atomics+fortran+pmi+romio+rsh~static~vt~wrapper-rpath fabrics=ucx %oneapi@2025.3.1
+  - intel-oneapi-mkl cflags=-O3 cxxflags=-O3 fflags=-O3 +cluster+envmods~gfortran mpi_family=openmpi threads=none %oneapi@2025.3.1
+
+uid=bcfd1bc2e64eaba3
+  specs:
+  - gcc~binutils+bootstrap~graphite~mold~nvptx build_type=Release languages='c,c++,fortran'
+  - mpich cflags=-O3 cppflags=-DNDEBUG cxxflags=-O3 +fortran+hwloc+hydra~pci+vci~verbs~wrapperrpath device=ch4 netmod=ofi %gcc@15.2.0
+  - openblas cflags=-O3 cppflags=-DNDEBUG cxxflags=-O3 ~bignuma~dynamic_dispatch~fortran~ipo+locking+pic+shared build_system=cmake build_type=Release symbol_suffix=none threads=openmp %gcc@15.2.0
+
+uid=a8e1b960327c014b
+  specs:
+  - gcc~binutils~bootstrap~graphite~mold+strip build_system=autotools build_type=Release languages='c,c++,fortran'
+  - mpich cflags=-O3 cppflags=-DNDEBUG cxxflags=-O3 +fortran~hwloc+hydra~romio~vci~verbs+wrapperrpath device=ch4 netmod=ucx pmi=pmi2 %gcc@15.2.0
+  - openblas cflags=-O3 cppflags=-DNDEBUG cxxflags=-O3 ~bignuma~consistent_fpcsr~dynamic_dispatch~fortran~ilp64~ipo+locking+pic+shared build_system=cmake build_type=Release %gcc@15.2.0
+
+uid=eda58c5d97fc1788
+  specs:
+  - gcc~binutils~bootstrap+graphite~mold~nvptx~strip build_system=autotools languages='c,c++,fortran'
+  - mpich cflags=-O3 cxxflags=-O3 fflags=-O3 +fortran+hydra+pci~romio~vci~verbs device=ch4 pmi=pmi2 %gcc@15.2.0
+  - openblas cflags=-O3 cxxflags=-O3 fflags=-O3 ~bignuma~dynamic_dispatch~ilp64+locking+pic+shared build_system=cmake build_type=Release symbol_suffix=none threads=openmp %gcc@15.2.0
+
+uid=32bbc3763eede50f
+  specs:
+  - intel-oneapi-compilers~envmods
+  - mpich cflags=-O3 cxxflags=-O3 fflags=-O3 ~hwloc+hydra~pci+romio+vci device=ch4 pmi=pmi2 %oneapi@2025.3.1
+  - intel-oneapi-mkl cflags=-O3 cxxflags=-O3 fflags=-O3 ~cluster+envmods~gfortran mpi_family=mpich threads=none %oneapi@2025.3.1
+
+uid=5c59c2339ddd1e96
+  specs:
+  - gcc
+  - mpich %gcc@15.2.0
+  - openblas %gcc@15.2.0
+
+uid=d2e3eeb63a03074a
+  specs:
+  - intel-oneapi-compilers
+  - mpich cflags=-O3 cxxflags=-O3 %oneapi@2025.3.1
+  - intel-oneapi-mkl cflags=-O3 cxxflags=-O3  mpi_family=mpich %oneapi@2025.3.1
+  
+uid=d991589505b0b6ef
+  specs:
+  - gcc
+  - mpich cflags=-O3 cxxflags=-O3 fflags=-O3 %gcc@15.2.0
+  - openblas cflags=-O3 cxxflags=-O3 fflags=-O3 %gcc@15.2.0
+
+uid=ec53e1efc3386881
+  specs:
+  - intel-oneapi-compilers
+  - mpich cflags='-O3 -fPIC' cxxflags='-O3 -fPIC' %oneapi@2025.3.1
+  - intel-oneapi-mkl cflags='-O3 -fPIC' cxxflags='-O3 -fPIC'  mpi_family=mpich %oneapi@2025.3.1
+
+uid=3a6e3904105d47c5
+  specs:
+  - intel-oneapi-compilers
+  - mpich %oneapi@2025.3.1
+  - openblas %oneapi@2025.3.1
+
+uid=f18a0e0455fbebe5
+ specs:
+  - intel-oneapi-compilers
+  - mpich %oneapi@2025.3.1
+  - intel-oneapi-mkl mpi_family=mpich %oneapi@2025.3.1
+
+uid=69e1eecef556bee1
+ specs:
+  - gcc~binutils~bootstrap+graphite~mold~nvptx+strip build_system=autotools build_type=Release languages='c,c++,fortran'
+  - openmpi@4 cflags=-O2 cxxflags=-O2 +atomics~fortran+legacylaunchers~pmi~romio~rsh~static~two_level_namespace+vt~wrapper-rpath fabrics=ofi schedulers=slurm %gcc@15.2.0
+  - intel-oneapi-mkl cflags=-O2 cxxflags=-O2 +cluster+envmods+gfortran~shared mpi_family=openmpi threads=none %gcc@15.2.0
+
+uid=1a1b1315da8db969
+  specs:
+  - gcc+binutils+bootstrap~graphite~mold~nvptx~strip build_system=autotools build_type=Release languages='c,c++,fortran'
+  - mpich cflags='-O2 -fPIC' cxxflags='-O2 -fPIC' +fortran~hwloc+hydra+pci~romio~vci~verbs+wrapperrpath device=ch4 netmod=ucx pmi=pmi2 %gcc@15.2.0
+  - intel-oneapi-mkl cflags='-O2 -fPIC' cxxflags='-O2 -fPIC' ~cluster~envmods~gfortran+shared mpi_family=mpich threads=openmp %gcc@15.2.0
+
+
+uid= 87bbb1f27eb46b8d
+ specs:
+  - gcc~binutils+bootstrap~graphite~mold~nvptx+strip build_system=autotools build_type=Release languages='c,c++,fortran'
+  - openmpi@4 cflags='-O3 -fPIC' cxxflags='-O3 -fPIC' ~atomics+fortran+legacylaunchers+pmi~romio~rsh~static~two_level_namespace~vt+wrapper-rpath fabrics=ucx schedulers=slurm %gcc@15.2.0
+  - intel-oneapi-mkl cflags='-O3 -fPIC' cxxflags='-O3 -fPIC' +cluster~envmods~gfortran~shared mpi_family=openmpi threads=none %gcc@15.2.0
+
+
+uid=b395bc9db8974253
+  specs:
+  - intel-oneapi-compilers
+  - mpich cflags=-O3 cxxflags=-O3 %oneapi@2025.3.1
+  - openblas cflags=-O3 cxxflags=-O3 %oneapi@2025.3.1
+
+
+uid=6e452e0287366100
+ specs:
+  - intel-oneapi-compilers
+  - mpich cflags=-O2 cxxflags=-O2 %oneapi@2025.3.1
+  - openblas cflags=-O2 cxxflags=-O2 %oneapi@2025.3.1
+
+uid=87bbb1f27eb46b8d
+  specs:
+  - gcc~binutils+bootstrap~graphite~mold~nvptx+strip build_system=autotools build_type=Release languages='c,c++,fortran'
+  - openmpi@4 cflags='-O3 -fPIC' cxxflags='-O3 -fPIC' ~atomics+fortran+legacylaunchers+pmi~romio~rsh~static~two_level_namespace~vt+wrapper-rpath fabrics=ucx schedulers=slurm %gcc@15.2.0
+  - intel-oneapi-mkl cflags='-O3 -fPIC' cxxflags='-O3 -fPIC' +cluster~envmods~gfortran~shared mpi_family=openmpi threads=none %gcc@15.2.0
+
+uid=8c13fabb1fcad26d
+specs:
+  - gcc+binutils+bootstrap+graphite~mold~nvptx~strip build_system=autotools build_type=Release languages='c,c++,fortran'
+  - mpich cflags=-O3 cxxflags=-O3 fflags=-O3 +fortran+hwloc+hydra+pci+romio~vci~verbs+wrapperrpath device=ch4 netmod=ucx pmi=pmi2 %gcc@15.2.0
+  - intel-oneapi-mkl cflags=-O3 cxxflags=-O3 fflags=-O3 ~cluster~envmods~gfortran+shared mpi_family=mpich threads=none %gcc@15.2.0
+
+uid=8fde5adc43ee62db
+ specs:
+  - gcc+binutils+bootstrap~graphite~mold~nvptx+strip build_system=autotools build_type=Release languages='c,c++,fortran'
+  - mpich cflags='-O3 -march=native' cxxflags='-O3 -march=native' fflags='-O3 -march=native' +fortran+hwloc+hydra~pci~romio~vci~verbs~wrapperrpath device=ch4 netmod=ofi pmi=pmi2 %gcc@15.2.0
+  - intel-oneapi-mkl cflags='-O3 -march=native' cxxflags='-O3 -march=native' fflags='-O3 -march=native' ~cluster+envmods~gfortran+shared mpi_family=mpich threads=openmp %gcc@15.2.0
+
+
+uid=9648a315dfae486f
+ specs:
+  - gcc~binutils+bootstrap+graphite~mold~nvptx~strip build_system=autotools build_type=Release languages='c,c++,fortran'
+  - mpich cflags=-O3 cxxflags=-O3 fflags=-O3 +fortran+hwloc+hydra~pci~romio+vci~verbs+wrapperrpath device=ch4 netmod=ucx pmi=pmi2 %gcc@15.2.0
+  - openblas cflags=-O3 cxxflags=-O3 fflags=-O3 ~bignuma~consistent_fpcsr~dynamic_dispatch+fortran~ilp64~ipo~locking~pic+shared build_system=cmake build_type=Release symbol_suffix=none threads=openmp %gcc@15.2.0
+
+
+
+uid=96fe165b2ddd96c7
+  specs:
+  - intel-oneapi-compilers+envmods
+  - mpich cflags='-O3 -ffast-math' cxxflags='-O3 -ffast-math' +fortran+hwloc+hydra~pci+romio+vci~verbs~wrapperrpath device=ch4 netmod=ofi pmi=pmi2 %oneapi@2025.3.1
+  - intel-oneapi-mkl cflags='-O3 -ffast-math' cxxflags='-O3 -ffast-math' ~cluster~envmods+gfortran~shared mpi_family=mpich threads=none %oneapi@2025.3.1
+
+uid=e46a43ec24ab1cf3
+  specs:
+  - intel-oneapi-compilers~envmods
+  - mpich cflags='-O3 -march=native' cxxflags='-O3 -march=native' fflags='-O3 -march=native' +fortran+hwloc+hydra+pci+romio+vci~verbs~wrapperrpath device=ch4 netmod=ucx pmi=pmi2 %oneapi@2025.3.1
+  - intel-oneapi-mkl cflags='-O3 -march=native' cxxflags='-O3 -march=native' fflags='-O3 -march=native' +cluster+envmods~gfortran~shared mpi_family=mpich threads=openmp %oneapi@2025.3.1
+
+
+uid=1774506f6ac48a6b
+  specs:
+  - gcc+binutils~bootstrap+graphite~mold~nvptx+strip build_system=autotools build_type=Release languages='c,c++,fortran'
+  - mpich cflags='-O3 -march=native' cxxflags='-O3 -march=native' +fortran+hwloc+hydra+pci+romio+vci~verbs~wrapperrpath device=ch4 netmod=ucx pmi=pmi2 %gcc@15.2.0
+  - intel-oneapi-mkl cflags='-O3 -march=native' cxxflags='-O3 -march=native' ~cluster~envmods+gfortran+shared mpi_family=mpich threads=none %gcc@15.2.0
+
+
+uid=2dc351dc40844ab4
+  specs:
+  - gcc+binutils+bootstrap+graphite~mold~nvptx+strip build_system=autotools build_type=Release languages='c,c++,fortran'
+  - mpich cflags='-O2 -fPIC' cxxflags='-O2 -fPIC' +fortran~hwloc+hydra~pci~romio+vci~verbs+wrapperrpath device=ch4 netmod=ofi pmi=pmi2 %gcc@15.2.0
+  - openblas cflags='-O2 -fPIC' cxxflags='-O2 -fPIC' ~bignuma~consistent_fpcsr~dynamic_dispatch+fortran~ilp64~ipo~locking~pic+shared build_system=cmake build_type=Release symbol_suffix=none threads=none %gcc@15.2.0
+
+
+uid=942a242b77de381f
+  specs:
+  - gcc~binutils~bootstrap+graphite~mold~nvptx~strip build_system=autotools build_type=Release languages='c,c++,fortran'
+  - mpich cflags='-O3 -ffast-math' cxxflags='-O3 -ffast-math' +fortran+hwloc+hydra~pci+romio+vci~verbs~wrapperrpath device=ch4 netmod=ucx pmi=pmi2 %gcc@15.2.0
+  - openblas cflags='-O3 -ffast-math' cxxflags='-O3 -ffast-math' ~bignuma~consistent_fpcsr~dynamic_dispatch+fortran~ilp64~ipo~locking+pic+shared build_system=cmake build_type=Release symbol_suffix=none threads=none %gcc@15.2.0
+
+uid=836f93a0695b5544
+  specs:
+  - intel-oneapi-compilers~envmods
+  - mpich cflags=-O3 cxxflags=-O3 +fortran+hwloc+hydra+pci~romio+vci~verbs~wrapperrpath device=ch4 netmod=ucx pmi=pmi2 %oneapi@2025.3.1
+  - intel-oneapi-mkl cflags=-O3 cxxflags=-O3 ~cluster~envmods+gfortran~shared mpi_family=mpich threads=none %oneapi@2025.3.1
+
+uid=8440fbae56683f23
+ specs:
+  - intel-oneapi-compilers~envmods
+  - mpich cflags='-O3 -ffast-math' cxxflags='-O3 -ffast-math' +fortran+hwloc+hydra+pci+romio+vci~verbs+wrapperrpath device=ch4 netmod=ofi pmi=pmi2 %oneapi@2025.3.1
+  - openblas cflags='-O3 -ffast-math' cxxflags='-O3 -ffast-math' ~bignuma~consistent_fpcsr~dynamic_dispatch+fortran~ilp64~ipo~locking+pic+shared build_system=cmake build_type=Release symbol_suffix=none threads=none %oneapi@2025.3.1
+
+uid=d1bfa905796b3497
+specs:
+  - gcc
+  - openmpi@4 cflags='-O3 -march=native' cxxflags='-O3 -march=native' %gcc@15.2.0
+  - openblas cflags='-O3 -march=native' cxxflags='-O3 -march=native' %gcc@15.2.0
+  
+uid=e0b3d0b3337dbe4e
+  specs:
+  - gcc~binutils~bootstrap~nvptx~strip build_system=autotools build_type=Release languages='c,c++,fortran'
+  - openmpi cflags=-O3 cxxflags=-O3 ~cray-xpmem~cuda~fortran~rocm~romio~static~two_level_namespace~wrapper-rpath %gcc@15.2.0
+  - openblas cflags=-O3 cxxflags=-O3 ~bignuma~consistent_fpcsr~dynamic_dispatch~fortran~ilp64~ipo~locking~pic build_system=cmake build_type=Release symbol_suffix=none threads=openmp %gcc@15.2.0
+
+uid=c44fa7010bbe4282
+  specs:
+  - intel-oneapi-compilers
+  - openmpi cflags=-O3 cxxflags=-O3 fflags=-O3 ~cray-xpmem~cuda~debug+fortran~memchecker~pmi~rocm+rsh~static~two_level_namespace+wrapper-rpath build_system=autotools schedulers=slurm %oneapi@2025.3.1
+  - intel-oneapi-mkl cflags=-O3 cxxflags=-O3 fflags=-O3 ~cluster~gfortran~ilp64 mpi_family=openmpi %oneapi@2025.3.1
+  
+uid=dacd66d2f38d17c7
+  specs:
+  - gcc~binutils~bootstrap+graphite~mold~nvptx+strip build_type=Release languages='c,c++,fortran'
+  - openmpi cflags=-O3 cppflags=-DNDEBUG cxxflags=-O3 ~atomics~cray-xpmem~cxx~cxx_exceptions~debug+fortran~pmi~romio+rsh~static~two_level_namespace build_system=autotools fabrics=ucx schedulers=slurm %gcc@15.2.0
+  - openblas cflags=-O3 cppflags=-DNDEBUG cxxflags=-O3 ~bignuma~ilp64~ipo+shared build_system=cmake build_type=Release symbol_suffix=none threads=openmp %gcc@15.2.0
+
+
+uid=33f4e48e42094717
+  specs:
+  - gcc
+  - openmpi@4 cflags='-O3 -march=native' cxxflags='-O3 -march=native' fflags='-O3 -march=native' %gcc@15.2.0
+  - openblas cflags='-O3 -march=native' cxxflags='-O3 -march=native' fflags='-O3 -march=native' %gcc@15.2.0
+
+uid=852e041223c0f08f
+  specs:
+  - gcc
+  - mpich %gcc@15.2.0
+  - intel-oneapi-mkl mpi_family=mpich %gcc@15.2.0
+
+uid=3b975b0132e4510d
+  specs:
+  - gcc
+  - mpich cflags='-O3 -ffast-math' cxxflags='-O3 -ffast-math' %gcc@15.2.0
+  - openblas cflags='-O3 -ffast-math' cxxflags='-O3 -ffast-math' %gcc@15.2.0
+
+uid=a8c98ee1f38445ba
+ specs:
+  - gcc
+  - mpich cflags=-O2 cxxflags=-O2 %gcc@15.2.0
+  - openblas cflags=-O2 cxxflags=-O2 %gcc@15.2.0
+
+

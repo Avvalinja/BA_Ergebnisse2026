@@ -1,0 +1,734 @@
+JOB-ID: 197294.out for env /home/julius/final/builds/33f4e48e42094717
+HPL
+--------------------------------------------------------------------------
+WARNING: Could not generate an xpmem segment id for this process'
+address space.
+
+The vader shared memory BTL will fall back on another single-copy
+mechanism if one is available. This may result in lower performance.
+
+  Local host: west3
+  Error code: 2 (No such file or directory)
+--------------------------------------------------------------------------
+================================================================================
+HPLinpack 2.3  --  High-Performance Linpack benchmark  --   December 2, 2018
+Written by A. Petitet and R. Clint Whaley,  Innovative Computing Laboratory, UTK
+Modified by Piotr Luszczek, Innovative Computing Laboratory, UTK
+Modified by Julien Langou, University of Colorado Denver
+================================================================================
+
+An explanation of the input/output parameters follows:
+T/V    : Wall time / encoded variant.
+N      : The order of the coefficient matrix A.
+NB     : The partitioning blocking factor.
+P      : The number of process rows.
+Q      : The number of process columns.
+Time   : Time in seconds to solve the linear system.
+Gflops : Rate of execution for solving the linear system.
+
+The following parameter values will be used:
+
+N      :   24960 
+NB     :     192 
+PMAP   : Row-major process mapping
+P      :       3 
+Q      :       4 
+PFACT  :   Right 
+NBMIN  :       4 
+NDIV   :       2 
+RFACT  :   Crout 
+BCAST  :  1ringM 
+DEPTH  :       1 
+SWAP   : Mix (threshold = 64)
+L1     : transposed form
+U      : transposed form
+EQUIL  : yes
+ALIGN  : 8 double precision words
+
+--------------------------------------------------------------------------------
+
+- The matrix A is randomly generated for each test.
+- The following scaled residual check will be computed:
+      ||Ax-b||_oo / ( eps * ( || x ||_oo * || A ||_oo + || b ||_oo ) * N )
+- The relative machine precision (eps) is taken to be               1.110223e-16
+- Computational tests pass if scaled residuals are less than                16.0
+
+Column=000000192 Fraction= 0.8% Gflops=9.229e+02
+[west3:1921253] 11 more processes have sent help message help-btl-vader.txt / xpmem-make-failed
+[west3:1921253] Set MCA parameter "orte_base_help_aggregate" to 0 to see all help / error messages
+Column=000000384 Fraction= 1.5% Gflops=6.086e+01
+Column=000000576 Fraction= 2.3% Gflops=4.734e+01
+Column=000000768 Fraction= 3.1% Gflops=4.324e+01
+Column=000000960 Fraction= 3.8% Gflops=3.945e+01
+Column=000001152 Fraction= 4.6% Gflops=3.863e+01
+Column=000001344 Fraction= 5.4% Gflops=3.719e+01
+Column=000001536 Fraction= 6.2% Gflops=3.684e+01
+Column=000001728 Fraction= 6.9% Gflops=3.599e+01
+Column=000001920 Fraction= 7.7% Gflops=3.589e+01
+Column=000002112 Fraction= 8.5% Gflops=3.533e+01
+Column=000002304 Fraction= 9.2% Gflops=3.526e+01
+Column=000002496 Fraction=10.0% Gflops=3.488e+01
+Column=000002688 Fraction=10.8% Gflops=3.491e+01
+Column=000002880 Fraction=11.5% Gflops=3.479e+01
+Column=000003072 Fraction=12.3% Gflops=3.476e+01
+Column=000003264 Fraction=13.1% Gflops=3.450e+01
+Column=000003456 Fraction=13.8% Gflops=3.453e+01
+Column=000003648 Fraction=14.6% Gflops=3.438e+01
+Column=000003840 Fraction=15.4% Gflops=3.438e+01
+Column=000004032 Fraction=16.2% Gflops=3.419e+01
+Column=000004224 Fraction=16.9% Gflops=3.420e+01
+Column=000004416 Fraction=17.7% Gflops=3.404e+01
+Column=000004608 Fraction=18.5% Gflops=3.405e+01
+Column=000004800 Fraction=19.2% Gflops=3.393e+01
+Column=000004992 Fraction=20.0% Gflops=3.396e+01
+Column=000005184 Fraction=20.8% Gflops=3.387e+01
+Column=000005376 Fraction=21.5% Gflops=3.388e+01
+Column=000005568 Fraction=22.3% Gflops=3.380e+01
+Column=000005760 Fraction=23.1% Gflops=3.383e+01
+Column=000005952 Fraction=23.8% Gflops=3.370e+01
+Column=000006144 Fraction=24.6% Gflops=3.372e+01
+Column=000006336 Fraction=25.4% Gflops=3.358e+01
+Column=000006528 Fraction=26.2% Gflops=3.360e+01
+Column=000006720 Fraction=26.9% Gflops=3.351e+01
+Column=000006912 Fraction=27.7% Gflops=3.352e+01
+Column=000007104 Fraction=28.5% Gflops=3.342e+01
+Column=000007296 Fraction=29.2% Gflops=3.345e+01
+Column=000007488 Fraction=30.0% Gflops=3.345e+01
+Column=000007680 Fraction=30.8% Gflops=3.344e+01
+Column=000007872 Fraction=31.5% Gflops=3.336e+01
+Column=000008064 Fraction=32.3% Gflops=3.338e+01
+Column=000008256 Fraction=33.1% Gflops=3.335e+01
+Column=000008448 Fraction=33.8% Gflops=3.336e+01
+Column=000008640 Fraction=34.6% Gflops=3.328e+01
+Column=000008832 Fraction=35.4% Gflops=3.330e+01
+Column=000009024 Fraction=36.2% Gflops=3.323e+01
+Column=000009216 Fraction=36.9% Gflops=3.324e+01
+Column=000009408 Fraction=37.7% Gflops=3.317e+01
+Column=000009600 Fraction=38.5% Gflops=3.319e+01
+Column=000009792 Fraction=39.2% Gflops=3.315e+01
+Column=000009984 Fraction=40.0% Gflops=3.315e+01
+Column=000010176 Fraction=40.8% Gflops=3.311e+01
+Column=000010368 Fraction=41.5% Gflops=3.313e+01
+Column=000010560 Fraction=42.3% Gflops=3.306e+01
+Column=000010752 Fraction=43.1% Gflops=3.307e+01
+Column=000010944 Fraction=43.8% Gflops=3.301e+01
+Column=000011136 Fraction=44.6% Gflops=3.302e+01
+Column=000011328 Fraction=45.4% Gflops=3.296e+01
+Column=000011520 Fraction=46.2% Gflops=3.296e+01
+Column=000011712 Fraction=46.9% Gflops=3.290e+01
+Column=000011904 Fraction=47.7% Gflops=3.291e+01
+Column=000012096 Fraction=48.5% Gflops=3.292e+01
+Column=000012288 Fraction=49.2% Gflops=3.291e+01
+Column=000012480 Fraction=50.0% Gflops=3.287e+01
+Column=000012672 Fraction=50.8% Gflops=3.288e+01
+Column=000012864 Fraction=51.5% Gflops=3.283e+01
+Column=000013056 Fraction=52.3% Gflops=3.283e+01
+Column=000013248 Fraction=53.1% Gflops=3.277e+01
+Column=000013440 Fraction=53.8% Gflops=3.278e+01
+Column=000013632 Fraction=54.6% Gflops=3.274e+01
+Column=000013824 Fraction=55.4% Gflops=3.274e+01
+Column=000014016 Fraction=56.2% Gflops=3.268e+01
+Column=000014208 Fraction=56.9% Gflops=3.269e+01
+Column=000014400 Fraction=57.7% Gflops=3.267e+01
+Column=000014592 Fraction=58.5% Gflops=3.266e+01
+Column=000014784 Fraction=59.2% Gflops=3.263e+01
+Column=000014976 Fraction=60.0% Gflops=3.263e+01
+Column=000015168 Fraction=60.8% Gflops=3.261e+01
+Column=000015360 Fraction=61.5% Gflops=3.261e+01
+Column=000015552 Fraction=62.3% Gflops=3.257e+01
+Column=000015744 Fraction=63.1% Gflops=3.257e+01
+Column=000015936 Fraction=63.8% Gflops=3.254e+01
+Column=000016128 Fraction=64.6% Gflops=3.254e+01
+Column=000016320 Fraction=65.4% Gflops=3.251e+01
+Column=000016512 Fraction=66.2% Gflops=3.251e+01
+Column=000016704 Fraction=66.9% Gflops=3.249e+01
+Column=000016896 Fraction=67.7% Gflops=3.249e+01
+Column=000017088 Fraction=68.5% Gflops=3.247e+01
+Column=000017280 Fraction=69.2% Gflops=3.248e+01
+Column=000017472 Fraction=70.0% Gflops=3.244e+01
+Column=000017664 Fraction=70.8% Gflops=3.244e+01
+Column=000017856 Fraction=71.5% Gflops=3.242e+01
+Column=000018048 Fraction=72.3% Gflops=3.242e+01
+Column=000018240 Fraction=73.1% Gflops=3.240e+01
+Column=000018432 Fraction=73.8% Gflops=3.240e+01
+Column=000018624 Fraction=74.6% Gflops=3.238e+01
+Column=000018816 Fraction=75.4% Gflops=3.238e+01
+Column=000019008 Fraction=76.2% Gflops=3.236e+01
+Column=000019200 Fraction=76.9% Gflops=3.235e+01
+Column=000019392 Fraction=77.7% Gflops=3.235e+01
+Column=000019584 Fraction=78.5% Gflops=3.235e+01
+Column=000019776 Fraction=79.2% Gflops=3.232e+01
+Column=000019968 Fraction=80.0% Gflops=3.232e+01
+Column=000020160 Fraction=80.8% Gflops=3.231e+01
+Column=000020352 Fraction=81.5% Gflops=3.231e+01
+Column=000020544 Fraction=82.3% Gflops=3.230e+01
+Column=000020736 Fraction=83.1% Gflops=3.229e+01
+Column=000020928 Fraction=83.8% Gflops=3.228e+01
+Column=000021120 Fraction=84.6% Gflops=3.228e+01
+Column=000021312 Fraction=85.4% Gflops=3.227e+01
+Column=000021504 Fraction=86.2% Gflops=3.226e+01
+Column=000021696 Fraction=86.9% Gflops=3.225e+01
+Column=000021888 Fraction=87.7% Gflops=3.225e+01
+Column=000022080 Fraction=88.5% Gflops=3.224e+01
+Column=000022272 Fraction=89.2% Gflops=3.224e+01
+Column=000022464 Fraction=90.0% Gflops=3.223e+01
+Column=000022656 Fraction=90.8% Gflops=3.223e+01
+Column=000022848 Fraction=91.5% Gflops=3.223e+01
+Column=000023040 Fraction=92.3% Gflops=3.223e+01
+Column=000023232 Fraction=93.1% Gflops=3.222e+01
+Column=000023424 Fraction=93.8% Gflops=3.222e+01
+Column=000023616 Fraction=94.6% Gflops=3.222e+01
+Column=000023808 Fraction=95.4% Gflops=3.222e+01
+Column=000024000 Fraction=96.2% Gflops=3.221e+01
+Column=000024192 Fraction=96.9% Gflops=3.221e+01
+Column=000024384 Fraction=97.7% Gflops=3.221e+01
+Column=000024576 Fraction=98.5% Gflops=3.221e+01
+Column=000024768 Fraction=99.2% Gflops=3.221e+01
+================================================================================
+T/V                N    NB     P     Q               Time                 Gflops
+--------------------------------------------------------------------------------
+WR11C2R4       24960   192     3     4             321.99             3.2198e+01
+HPL_pdgesv() start time Tue Jun 16 01:27:39 2026
+
+HPL_pdgesv() end time   Tue Jun 16 01:33:01 2026
+
+--VVV--VVV--VVV--VVV--VVV--VVV--VVV--VVV--VVV--VVV--VVV--VVV--VVV--VVV--VVV-
+Max aggregated wall time rfact . . . :               2.20
++ Max aggregated wall time pfact . . :               0.40
++ Max aggregated wall time mxswp . . :               0.29
+Max aggregated wall time update  . . :             319.69
++ Max aggregated wall time laswp . . :              21.53
+Max aggregated wall time up tr sv  . :               0.14
+--------------------------------------------------------------------------------
+||Ax-b||_oo/(eps*(||A||_oo*||x||_oo+||b||_oo)*N)=   3.92806354e-03 ...... PASSED
+================================================================================
+
+Finished      1 tests with the following results:
+              1 tests completed and passed residual checks,
+              0 tests completed and failed residual checks,
+              0 tests skipped because of illegal input values.
+--------------------------------------------------------------------------------
+
+End of Tests.
+================================================================================
+OSU Micro-Benchmarks
+--------------------------------------------------------------------------
+WARNING: Could not generate an xpmem segment id for this process'
+address space.
+
+The vader shared memory BTL will fall back on another single-copy
+mechanism if one is available. This may result in lower performance.
+
+  Local host: west3
+  Error code: 2 (No such file or directory)
+--------------------------------------------------------------------------
+
+# OSU MPI Latency Test v7.5
+# Datatype: MPI_CHAR.
+# Size       Avg Latency(us)
+1                       0.39
+2                       0.39
+4                       0.38
+8                       0.27
+16                      0.30
+32                      0.28
+64                      0.32
+128                     0.33
+256                     0.37
+512                     0.46
+1024                    0.54
+2048                    0.73
+4096                    1.07
+8192                    1.85
+16384                   3.71
+32768                   7.07
+65536                  13.34
+131072                 27.49
+262144                 58.60
+524288                115.47
+1048576               229.45
+2097152               468.43
+[west3:1921344] 1 more process has sent help message help-btl-vader.txt / xpmem-make-failed
+[west3:1921344] Set MCA parameter "orte_base_help_aggregate" to 0 to see all help / error messages
+4194304              1173.27
+--------------------------------------------------------------------------
+WARNING: Could not generate an xpmem segment id for this process'
+address space.
+
+The vader shared memory BTL will fall back on another single-copy
+mechanism if one is available. This may result in lower performance.
+
+  Local host: west3
+  Error code: 2 (No such file or directory)
+--------------------------------------------------------------------------
+
+# OSU MPI Bandwidth Test v7.5
+# Datatype: MPI_CHAR.
+# Size      Bandwidth (MB/s)
+1                       5.96
+2                      13.59
+4                      28.01
+8                      55.68
+16                    110.24
+32                    217.99
+64                    345.06
+128                   526.75
+256                   900.06
+512                  1924.29
+1024                 3361.97
+2048                 5281.82
+4096                 7334.01
+8192                 9316.63
+16384                9807.22
+32768                9221.25
+65536               10135.28
+131072              10664.66
+262144              10940.01
+[west3:1921358] 1 more process has sent help message help-btl-vader.txt / xpmem-make-failed
+[west3:1921358] Set MCA parameter "orte_base_help_aggregate" to 0 to see all help / error messages
+524288              11095.64
+1048576             11184.57
+2097152             11235.88
+4194304             11239.81
+--------------------------------------------------------------------------
+WARNING: Could not generate an xpmem segment id for this process'
+address space.
+
+The vader shared memory BTL will fall back on another single-copy
+mechanism if one is available. This may result in lower performance.
+
+  Local host: west3
+  Error code: 2 (No such file or directory)
+--------------------------------------------------------------------------
+
+# OSU MPI Bi-Directional Bandwidth Test v7.5
+# Datatype: MPI_CHAR.
+# Size      Bandwidth (MB/s)
+1                       7.75
+2                      16.82
+4                      33.85
+8                      68.07
+16                    132.81
+32                    270.86
+64                    368.61
+128                   588.53
+256                  1030.62
+512                  1927.01
+1024                 3348.95
+2048                 5324.23
+4096                 7558.61
+8192                 9482.83
+16384                9572.80
+32768                9080.00
+65536                9991.32
+131072              10432.30
+[west3:1921373] 1 more process has sent help message help-btl-vader.txt / xpmem-make-failed
+[west3:1921373] Set MCA parameter "orte_base_help_aggregate" to 0 to see all help / error messages
+262144              10677.74
+524288              10792.69
+1048576             10850.14
+2097152             10877.47
+4194304             10881.41
+--------------------------------------------------------------------------
+WARNING: Could not generate an xpmem segment id for this process'
+address space.
+
+The vader shared memory BTL will fall back on another single-copy
+mechanism if one is available. This may result in lower performance.
+
+  Local host: west3
+  Error code: 2 (No such file or directory)
+--------------------------------------------------------------------------
+# OSU MPI_Put Latency Test v7.5
+# Window creation: MPI_Win_allocate
+# Synchronization: MPI_Win_flush
+# Datatype: MPI_CHAR.
+# Size          Latency (us)
+1                       0.20
+2                       0.20
+4                       0.20
+8                       0.21
+16                      0.20
+32                      0.20
+64                      0.21
+128                     0.21
+256                     0.21
+512                     0.22
+1024                    0.30
+2048                    0.25
+4096                    0.31
+8192                    0.47
+16384                   1.21
+32768                   2.57
+65536                   5.00
+131072                  9.87
+262144                 27.12
+524288                 54.19
+1048576               108.73
+2097152               218.50
+4194304               460.92
+[west3:1921387] 1 more process has sent help message help-btl-vader.txt / xpmem-make-failed
+[west3:1921387] Set MCA parameter "orte_base_help_aggregate" to 0 to see all help / error messages
+--------------------------------------------------------------------------
+WARNING: Could not generate an xpmem segment id for this process'
+address space.
+
+The vader shared memory BTL will fall back on another single-copy
+mechanism if one is available. This may result in lower performance.
+
+  Local host: west3
+  Error code: 2 (No such file or directory)
+--------------------------------------------------------------------------
+# OSU MPI_Get latency Test v7.5
+# Window creation: MPI_Win_allocate
+# Synchronization: MPI_Win_flush
+# Datatype: MPI_CHAR.
+# Size          Latency (us)
+1                       0.20
+2                       0.20
+4                       0.20
+8                       0.20
+16                      0.20
+32                      0.20
+64                      0.20
+128                     0.19
+256                     0.20
+512                     0.20
+1024                    0.22
+2048                    0.26
+4096                    0.33
+8192                    0.49
+16384                   1.16
+32768                   2.57
+65536                   4.78
+131072                 10.20
+262144                 26.47
+524288                 54.58
+1048576               110.12
+2097152               221.10
+4194304               462.73
+[west3:1921400] 1 more process has sent help message help-btl-vader.txt / xpmem-make-failed
+[west3:1921400] Set MCA parameter "orte_base_help_aggregate" to 0 to see all help / error messages
+--------------------------------------------------------------------------
+WARNING: Could not generate an xpmem segment id for this process'
+address space.
+
+The vader shared memory BTL will fall back on another single-copy
+mechanism if one is available. This may result in lower performance.
+
+  Local host: west3
+  Error code: 2 (No such file or directory)
+--------------------------------------------------------------------------
+# OSU MPI_Put Bandwidth Test v7.5
+# Window creation: MPI_Win_allocate
+# Synchronization: MPI_Win_flush
+# Datatype: MPI_CHAR.
+# Size      Bandwidth (MB/s)
+1                      12.57
+2                      28.78
+4                      59.84
+8                     124.93
+16                    252.47
+32                    508.63
+64                    978.56
+128                  1965.11
+256                  3467.69
+512                  5603.19
+1024                 8143.03
+2048                 9177.68
+4096                 8565.34
+8192                 9101.08
+16384                9171.71
+32768                9366.60
+65536                9039.57
+131072               5521.33
+[west3:1921413] 1 more process has sent help message help-btl-vader.txt / xpmem-make-failed
+[west3:1921413] Set MCA parameter "orte_base_help_aggregate" to 0 to see all help / error messages
+262144               4855.40
+524288               4856.15
+1048576              4843.43
+2097152              4850.07
+4194304              4846.83
+--------------------------------------------------------------------------
+WARNING: Could not generate an xpmem segment id for this process'
+address space.
+
+The vader shared memory BTL will fall back on another single-copy
+mechanism if one is available. This may result in lower performance.
+
+  Local host: west3
+  Error code: 2 (No such file or directory)
+--------------------------------------------------------------------------
+# OSU MPI_Get Bandwidth Test v7.5
+# Window creation: MPI_Win_allocate
+# Synchronization: MPI_Win_flush
+# Datatype: MPI_CHAR.
+# Size      Bandwidth (MB/s)
+1                      12.52
+2                      25.59
+4                      63.43
+8                     129.60
+16                    257.70
+32                    510.88
+64                    997.12
+128                  1988.37
+256                  3502.07
+512                  5590.23
+1024                 8231.29
+2048                 9513.31
+4096                 8863.18
+8192                 9094.56
+16384                9110.98
+32768                9259.72
+65536                9043.99
+131072               5539.49
+[west3:1921428] 1 more process has sent help message help-btl-vader.txt / xpmem-make-failed
+[west3:1921428] Set MCA parameter "orte_base_help_aggregate" to 0 to see all help / error messages
+262144               4849.35
+524288               4866.96
+1048576              4872.84
+2097152              4869.46
+4194304              4859.83
+--------------------------------------------------------------------------
+WARNING: Could not generate an xpmem segment id for this process'
+address space.
+
+The vader shared memory BTL will fall back on another single-copy
+mechanism if one is available. This may result in lower performance.
+
+  Local host: west3
+  Error code: 2 (No such file or directory)
+--------------------------------------------------------------------------
+# OSU MPI_Accumulate latency Test v7.5
+# Window creation: MPI_Win_allocate
+# Synchronization: MPI_Win_flush
+# Datatype: MPI_CHAR.
+# Size          Latency (us)
+1                       0.33
+2                       0.33
+4                       0.34
+8                       0.34
+16                      0.35
+32                      0.38
+64                      0.40
+128                     0.49
+256                     0.66
+512                     1.00
+1024                    1.68
+2048                    2.87
+4096                    4.96
+8192                    9.54
+16384                  19.00
+32768                  37.76
+65536                  75.25
+131072                150.22
+262144                300.40
+524288                600.82
+1048576              1201.26
+[west3:1921444] 1 more process has sent help message help-btl-vader.txt / xpmem-make-failed
+[west3:1921444] Set MCA parameter "orte_base_help_aggregate" to 0 to see all help / error messages
+2097152              2403.44
+4194304              4817.87
+--------------------------------------------------------------------------
+There are not enough slots available in the system to satisfy the 24
+slots that were requested by the application:
+
+  /home/julius/spack/opt/spack/linux-westmere/osu-micro-benchmarks-7.5.1-donsbqoxfkixrmkjccx33niwavi5otdn/libexec/osu-micro-benchmarks/mpi/collective/osu_allreduce
+
+Either request fewer slots for your application, or make more slots
+available for use.
+
+A "slot" is the Open MPI term for an allocatable unit where we can
+launch a process.  The number of slots available are defined by the
+environment in which Open MPI processes are run:
+
+  1. Hostfile, via "slots=N" clauses (N defaults to number of
+     processor cores if not provided)
+  2. The --host command line parameter, via a ":N" suffix on the
+     hostname (N defaults to 1 if not provided)
+  3. Resource manager (e.g., SLURM, PBS/Torque, LSF, etc.)
+  4. If none of a hostfile, the --host command line parameter, or an
+     RM is present, Open MPI defaults to the number of processor cores
+
+In all the above cases, if you want Open MPI to default to the number
+of hardware threads instead of the number of processor cores, use the
+--use-hwthread-cpus option.
+
+Alternatively, you can use the --oversubscribe option to ignore the
+number of available slots when deciding the number of processes to
+launch.
+--------------------------------------------------------------------------
+--------------------------------------------------------------------------
+There are not enough slots available in the system to satisfy the 24
+slots that were requested by the application:
+
+  /home/julius/spack/opt/spack/linux-westmere/osu-micro-benchmarks-7.5.1-donsbqoxfkixrmkjccx33niwavi5otdn/libexec/osu-micro-benchmarks/mpi/collective/osu_bcast
+
+Either request fewer slots for your application, or make more slots
+available for use.
+
+A "slot" is the Open MPI term for an allocatable unit where we can
+launch a process.  The number of slots available are defined by the
+environment in which Open MPI processes are run:
+
+  1. Hostfile, via "slots=N" clauses (N defaults to number of
+     processor cores if not provided)
+  2. The --host command line parameter, via a ":N" suffix on the
+     hostname (N defaults to 1 if not provided)
+  3. Resource manager (e.g., SLURM, PBS/Torque, LSF, etc.)
+  4. If none of a hostfile, the --host command line parameter, or an
+     RM is present, Open MPI defaults to the number of processor cores
+
+In all the above cases, if you want Open MPI to default to the number
+of hardware threads instead of the number of processor cores, use the
+--use-hwthread-cpus option.
+
+Alternatively, you can use the --oversubscribe option to ignore the
+number of available slots when deciding the number of processes to
+launch.
+--------------------------------------------------------------------------
+--------------------------------------------------------------------------
+There are not enough slots available in the system to satisfy the 24
+slots that were requested by the application:
+
+  /home/julius/spack/opt/spack/linux-westmere/osu-micro-benchmarks-7.5.1-donsbqoxfkixrmkjccx33niwavi5otdn/libexec/osu-micro-benchmarks/mpi/collective/osu_barrier
+
+Either request fewer slots for your application, or make more slots
+available for use.
+
+A "slot" is the Open MPI term for an allocatable unit where we can
+launch a process.  The number of slots available are defined by the
+environment in which Open MPI processes are run:
+
+  1. Hostfile, via "slots=N" clauses (N defaults to number of
+     processor cores if not provided)
+  2. The --host command line parameter, via a ":N" suffix on the
+     hostname (N defaults to 1 if not provided)
+  3. Resource manager (e.g., SLURM, PBS/Torque, LSF, etc.)
+  4. If none of a hostfile, the --host command line parameter, or an
+     RM is present, Open MPI defaults to the number of processor cores
+
+In all the above cases, if you want Open MPI to default to the number
+of hardware threads instead of the number of processor cores, use the
+--use-hwthread-cpus option.
+
+Alternatively, you can use the --oversubscribe option to ignore the
+number of available slots when deciding the number of processes to
+launch.
+--------------------------------------------------------------------------
+--------------------------------------------------------------------------
+There are not enough slots available in the system to satisfy the 24
+slots that were requested by the application:
+
+  /home/julius/spack/opt/spack/linux-westmere/osu-micro-benchmarks-7.5.1-donsbqoxfkixrmkjccx33niwavi5otdn/libexec/osu-micro-benchmarks/mpi/collective/osu_allgather
+
+Either request fewer slots for your application, or make more slots
+available for use.
+
+A "slot" is the Open MPI term for an allocatable unit where we can
+launch a process.  The number of slots available are defined by the
+environment in which Open MPI processes are run:
+
+  1. Hostfile, via "slots=N" clauses (N defaults to number of
+     processor cores if not provided)
+  2. The --host command line parameter, via a ":N" suffix on the
+     hostname (N defaults to 1 if not provided)
+  3. Resource manager (e.g., SLURM, PBS/Torque, LSF, etc.)
+  4. If none of a hostfile, the --host command line parameter, or an
+     RM is present, Open MPI defaults to the number of processor cores
+
+In all the above cases, if you want Open MPI to default to the number
+of hardware threads instead of the number of processor cores, use the
+--use-hwthread-cpus option.
+
+Alternatively, you can use the --oversubscribe option to ignore the
+number of available slots when deciding the number of processes to
+launch.
+--------------------------------------------------------------------------
+--------------------------------------------------------------------------
+There are not enough slots available in the system to satisfy the 24
+slots that were requested by the application:
+
+  /home/julius/spack/opt/spack/linux-westmere/osu-micro-benchmarks-7.5.1-donsbqoxfkixrmkjccx33niwavi5otdn/libexec/osu-micro-benchmarks/mpi/collective/osu_reduce
+
+Either request fewer slots for your application, or make more slots
+available for use.
+
+A "slot" is the Open MPI term for an allocatable unit where we can
+launch a process.  The number of slots available are defined by the
+environment in which Open MPI processes are run:
+
+  1. Hostfile, via "slots=N" clauses (N defaults to number of
+     processor cores if not provided)
+  2. The --host command line parameter, via a ":N" suffix on the
+     hostname (N defaults to 1 if not provided)
+  3. Resource manager (e.g., SLURM, PBS/Torque, LSF, etc.)
+  4. If none of a hostfile, the --host command line parameter, or an
+     RM is present, Open MPI defaults to the number of processor cores
+
+In all the above cases, if you want Open MPI to default to the number
+of hardware threads instead of the number of processor cores, use the
+--use-hwthread-cpus option.
+
+Alternatively, you can use the --oversubscribe option to ignore the
+number of available slots when deciding the number of processes to
+launch.
+--------------------------------------------------------------------------
+--------------------------------------------------------------------------
+There are not enough slots available in the system to satisfy the 24
+slots that were requested by the application:
+
+  /home/julius/spack/opt/spack/linux-westmere/osu-micro-benchmarks-7.5.1-donsbqoxfkixrmkjccx33niwavi5otdn/libexec/osu-micro-benchmarks/mpi/collective/osu_scatter
+
+Either request fewer slots for your application, or make more slots
+available for use.
+
+A "slot" is the Open MPI term for an allocatable unit where we can
+launch a process.  The number of slots available are defined by the
+environment in which Open MPI processes are run:
+
+  1. Hostfile, via "slots=N" clauses (N defaults to number of
+     processor cores if not provided)
+  2. The --host command line parameter, via a ":N" suffix on the
+     hostname (N defaults to 1 if not provided)
+  3. Resource manager (e.g., SLURM, PBS/Torque, LSF, etc.)
+  4. If none of a hostfile, the --host command line parameter, or an
+     RM is present, Open MPI defaults to the number of processor cores
+
+In all the above cases, if you want Open MPI to default to the number
+of hardware threads instead of the number of processor cores, use the
+--use-hwthread-cpus option.
+
+Alternatively, you can use the --oversubscribe option to ignore the
+number of available slots when deciding the number of processes to
+launch.
+--------------------------------------------------------------------------
+--------------------------------------------------------------------------
+There are not enough slots available in the system to satisfy the 24
+slots that were requested by the application:
+
+  /home/julius/spack/opt/spack/linux-westmere/osu-micro-benchmarks-7.5.1-donsbqoxfkixrmkjccx33niwavi5otdn/libexec/osu-micro-benchmarks/mpi/collective/osu_gather
+
+Either request fewer slots for your application, or make more slots
+available for use.
+
+A "slot" is the Open MPI term for an allocatable unit where we can
+launch a process.  The number of slots available are defined by the
+environment in which Open MPI processes are run:
+
+  1. Hostfile, via "slots=N" clauses (N defaults to number of
+     processor cores if not provided)
+  2. The --host command line parameter, via a ":N" suffix on the
+     hostname (N defaults to 1 if not provided)
+  3. Resource manager (e.g., SLURM, PBS/Torque, LSF, etc.)
+  4. If none of a hostfile, the --host command line parameter, or an
+     RM is present, Open MPI defaults to the number of processor cores
+
+In all the above cases, if you want Open MPI to default to the number
+of hardware threads instead of the number of processor cores, use the
+--use-hwthread-cpus option.
+
+Alternatively, you can use the --oversubscribe option to ignore the
+number of available slots when deciding the number of processes to
+launch.
+--------------------------------------------------------------------------

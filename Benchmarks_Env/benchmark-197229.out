@@ -1,0 +1,439 @@
+JOB-ID: 197229.out for env /home/julius/final/builds/9648a315dfae486f
+HPL
+================================================================================
+HPLinpack 2.3  --  High-Performance Linpack benchmark  --   December 2, 2018
+Written by A. Petitet and R. Clint Whaley,  Innovative Computing Laboratory, UTK
+Modified by Piotr Luszczek, Innovative Computing Laboratory, UTK
+Modified by Julien Langou, University of Colorado Denver
+================================================================================
+
+An explanation of the input/output parameters follows:
+T/V    : Wall time / encoded variant.
+N      : The order of the coefficient matrix A.
+NB     : The partitioning blocking factor.
+P      : The number of process rows.
+Q      : The number of process columns.
+Time   : Time in seconds to solve the linear system.
+Gflops : Rate of execution for solving the linear system.
+
+The following parameter values will be used:
+
+N      :   24960 
+NB     :     192 
+PMAP   : Row-major process mapping
+P      :       3 
+Q      :       4 
+PFACT  :   Right 
+NBMIN  :       4 
+NDIV   :       2 
+RFACT  :   Crout 
+BCAST  :  1ringM 
+DEPTH  :       1 
+SWAP   : Mix (threshold = 64)
+L1     : transposed form
+U      : transposed form
+EQUIL  : yes
+ALIGN  : 8 double precision words
+
+--------------------------------------------------------------------------------
+
+- The matrix A is randomly generated for each test.
+- The following scaled residual check will be computed:
+      ||Ax-b||_oo / ( eps * ( || x ||_oo * || A ||_oo + || b ||_oo ) * N )
+- The relative machine precision (eps) is taken to be               1.110223e-16
+- Computational tests pass if scaled residuals are less than                16.0
+
+Column=000000192 Fraction= 0.8% Gflops=2.104e+02
+Column=000000384 Fraction= 1.5% Gflops=5.495e+01
+Column=000000576 Fraction= 2.3% Gflops=4.445e+01
+Column=000000768 Fraction= 3.1% Gflops=4.127e+01
+Column=000000960 Fraction= 3.8% Gflops=3.710e+01
+Column=000001152 Fraction= 4.6% Gflops=3.664e+01
+Column=000001344 Fraction= 5.4% Gflops=3.573e+01
+Column=000001536 Fraction= 6.2% Gflops=3.558e+01
+Column=000001728 Fraction= 6.9% Gflops=3.486e+01
+Column=000001920 Fraction= 7.7% Gflops=3.486e+01
+Column=000002112 Fraction= 8.5% Gflops=3.452e+01
+Column=000002304 Fraction= 9.2% Gflops=3.445e+01
+Column=000002496 Fraction=10.0% Gflops=3.407e+01
+Column=000002688 Fraction=10.8% Gflops=3.415e+01
+Column=000002880 Fraction=11.5% Gflops=3.385e+01
+Column=000003072 Fraction=12.3% Gflops=3.386e+01
+Column=000003264 Fraction=13.1% Gflops=3.379e+01
+Column=000003456 Fraction=13.8% Gflops=3.384e+01
+Column=000003648 Fraction=14.6% Gflops=3.362e+01
+Column=000003840 Fraction=15.4% Gflops=3.366e+01
+Column=000004032 Fraction=16.2% Gflops=3.348e+01
+Column=000004224 Fraction=16.9% Gflops=3.353e+01
+Column=000004416 Fraction=17.7% Gflops=3.343e+01
+Column=000004608 Fraction=18.5% Gflops=3.345e+01
+Column=000004800 Fraction=19.2% Gflops=3.329e+01
+Column=000004992 Fraction=20.0% Gflops=3.335e+01
+Column=000005184 Fraction=20.8% Gflops=3.326e+01
+Column=000005376 Fraction=21.5% Gflops=3.327e+01
+Column=000005568 Fraction=22.3% Gflops=3.321e+01
+Column=000005760 Fraction=23.1% Gflops=3.325e+01
+Column=000005952 Fraction=23.8% Gflops=3.317e+01
+Column=000006144 Fraction=24.6% Gflops=3.320e+01
+Column=000006336 Fraction=25.4% Gflops=3.311e+01
+Column=000006528 Fraction=26.2% Gflops=3.314e+01
+Column=000006720 Fraction=26.9% Gflops=3.305e+01
+Column=000006912 Fraction=27.7% Gflops=3.307e+01
+Column=000007104 Fraction=28.5% Gflops=3.295e+01
+Column=000007296 Fraction=29.2% Gflops=3.299e+01
+Column=000007488 Fraction=30.0% Gflops=3.293e+01
+Column=000007680 Fraction=30.8% Gflops=3.294e+01
+Column=000007872 Fraction=31.5% Gflops=3.287e+01
+Column=000008064 Fraction=32.3% Gflops=3.290e+01
+Column=000008256 Fraction=33.1% Gflops=3.281e+01
+Column=000008448 Fraction=33.8% Gflops=3.283e+01
+Column=000008640 Fraction=34.6% Gflops=3.275e+01
+Column=000008832 Fraction=35.4% Gflops=3.277e+01
+Column=000009024 Fraction=36.2% Gflops=3.270e+01
+Column=000009216 Fraction=36.9% Gflops=3.271e+01
+Column=000009408 Fraction=37.7% Gflops=3.265e+01
+Column=000009600 Fraction=38.5% Gflops=3.267e+01
+Column=000009792 Fraction=39.2% Gflops=3.263e+01
+Column=000009984 Fraction=40.0% Gflops=3.264e+01
+Column=000010176 Fraction=40.8% Gflops=3.260e+01
+Column=000010368 Fraction=41.5% Gflops=3.262e+01
+Column=000010560 Fraction=42.3% Gflops=3.256e+01
+Column=000010752 Fraction=43.1% Gflops=3.258e+01
+Column=000010944 Fraction=43.8% Gflops=3.252e+01
+Column=000011136 Fraction=44.6% Gflops=3.253e+01
+Column=000011328 Fraction=45.4% Gflops=3.247e+01
+Column=000011520 Fraction=46.2% Gflops=3.248e+01
+Column=000011712 Fraction=46.9% Gflops=3.242e+01
+Column=000011904 Fraction=47.7% Gflops=3.244e+01
+Column=000012096 Fraction=48.5% Gflops=3.240e+01
+Column=000012288 Fraction=49.2% Gflops=3.241e+01
+Column=000012480 Fraction=50.0% Gflops=3.236e+01
+Column=000012672 Fraction=50.8% Gflops=3.237e+01
+Column=000012864 Fraction=51.5% Gflops=3.233e+01
+Column=000013056 Fraction=52.3% Gflops=3.234e+01
+Column=000013248 Fraction=53.1% Gflops=3.227e+01
+Column=000013440 Fraction=53.8% Gflops=3.228e+01
+Column=000013632 Fraction=54.6% Gflops=3.224e+01
+Column=000013824 Fraction=55.4% Gflops=3.224e+01
+Column=000014016 Fraction=56.2% Gflops=3.220e+01
+Column=000014208 Fraction=56.9% Gflops=3.221e+01
+Column=000014400 Fraction=57.7% Gflops=3.218e+01
+Column=000014592 Fraction=58.5% Gflops=3.218e+01
+Column=000014784 Fraction=59.2% Gflops=3.213e+01
+Column=000014976 Fraction=60.0% Gflops=3.213e+01
+Column=000015168 Fraction=60.8% Gflops=3.210e+01
+Column=000015360 Fraction=61.5% Gflops=3.211e+01
+Column=000015552 Fraction=62.3% Gflops=3.207e+01
+Column=000015744 Fraction=63.1% Gflops=3.208e+01
+Column=000015936 Fraction=63.8% Gflops=3.205e+01
+Column=000016128 Fraction=64.6% Gflops=3.205e+01
+Column=000016320 Fraction=65.4% Gflops=3.201e+01
+Column=000016512 Fraction=66.2% Gflops=3.202e+01
+Column=000016704 Fraction=66.9% Gflops=3.200e+01
+Column=000016896 Fraction=67.7% Gflops=3.200e+01
+Column=000017088 Fraction=68.5% Gflops=3.197e+01
+Column=000017280 Fraction=69.2% Gflops=3.197e+01
+Column=000017472 Fraction=70.0% Gflops=3.195e+01
+Column=000017664 Fraction=70.8% Gflops=3.195e+01
+Column=000017856 Fraction=71.5% Gflops=3.193e+01
+Column=000018048 Fraction=72.3% Gflops=3.193e+01
+Column=000018240 Fraction=73.1% Gflops=3.191e+01
+Column=000018432 Fraction=73.8% Gflops=3.190e+01
+Column=000018624 Fraction=74.6% Gflops=3.189e+01
+Column=000018816 Fraction=75.4% Gflops=3.189e+01
+Column=000019008 Fraction=76.2% Gflops=3.187e+01
+Column=000019200 Fraction=76.9% Gflops=3.187e+01
+Column=000019392 Fraction=77.7% Gflops=3.186e+01
+Column=000019584 Fraction=78.5% Gflops=3.186e+01
+Column=000019776 Fraction=79.2% Gflops=3.184e+01
+Column=000019968 Fraction=80.0% Gflops=3.184e+01
+Column=000020160 Fraction=80.8% Gflops=3.182e+01
+Column=000020352 Fraction=81.5% Gflops=3.182e+01
+Column=000020544 Fraction=82.3% Gflops=3.180e+01
+Column=000020736 Fraction=83.1% Gflops=3.180e+01
+Column=000020928 Fraction=83.8% Gflops=3.178e+01
+Column=000021120 Fraction=84.6% Gflops=3.178e+01
+Column=000021312 Fraction=85.4% Gflops=3.178e+01
+Column=000021504 Fraction=86.2% Gflops=3.177e+01
+Column=000021696 Fraction=86.9% Gflops=3.176e+01
+Column=000021888 Fraction=87.7% Gflops=3.176e+01
+Column=000022080 Fraction=88.5% Gflops=3.176e+01
+Column=000022272 Fraction=89.2% Gflops=3.176e+01
+Column=000022464 Fraction=90.0% Gflops=3.175e+01
+Column=000022656 Fraction=90.8% Gflops=3.175e+01
+Column=000022848 Fraction=91.5% Gflops=3.175e+01
+Column=000023040 Fraction=92.3% Gflops=3.174e+01
+Column=000023232 Fraction=93.1% Gflops=3.174e+01
+Column=000023424 Fraction=93.8% Gflops=3.174e+01
+Column=000023616 Fraction=94.6% Gflops=3.173e+01
+Column=000023808 Fraction=95.4% Gflops=3.173e+01
+Column=000024000 Fraction=96.2% Gflops=3.173e+01
+Column=000024192 Fraction=96.9% Gflops=3.173e+01
+Column=000024384 Fraction=97.7% Gflops=3.173e+01
+Column=000024576 Fraction=98.5% Gflops=3.173e+01
+Column=000024768 Fraction=99.2% Gflops=3.172e+01
+================================================================================
+T/V                N    NB     P     Q               Time                 Gflops
+--------------------------------------------------------------------------------
+WR11C2R4       24960   192     3     4             326.93             3.1713e+01
+HPL_pdgesv() start time Mon Jun 15 18:53:07 2026
+
+HPL_pdgesv() end time   Mon Jun 15 18:58:34 2026
+
+--VVV--VVV--VVV--VVV--VVV--VVV--VVV--VVV--VVV--VVV--VVV--VVV--VVV--VVV--VVV-
+Max aggregated wall time rfact . . . :               3.07
++ Max aggregated wall time pfact . . :               1.22
++ Max aggregated wall time mxswp . . :               1.11
+Max aggregated wall time update  . . :             323.73
++ Max aggregated wall time laswp . . :              24.09
+Max aggregated wall time up tr sv  . :               0.14
+--------------------------------------------------------------------------------
+||Ax-b||_oo/(eps*(||A||_oo*||x||_oo+||b||_oo)*N)=   3.92806354e-03 ...... PASSED
+================================================================================
+
+Finished      1 tests with the following results:
+              1 tests completed and passed residual checks,
+              0 tests completed and failed residual checks,
+              0 tests skipped because of illegal input values.
+--------------------------------------------------------------------------------
+
+End of Tests.
+================================================================================
+OSU Micro-Benchmarks
+
+# OSU MPI Latency Test v7.5
+# Datatype: MPI_CHAR.
+# Size       Avg Latency(us)
+1                       0.87
+2                       0.91
+4                       0.86
+8                       0.89
+16                      0.86
+32                      0.93
+64                      0.90
+128                     1.30
+256                     1.10
+512                     1.16
+1024                    1.33
+2048                    1.57
+4096                    2.09
+8192                    2.62
+16384                   4.40
+32768                   6.76
+65536                  11.67
+131072                 20.57
+262144                 38.55
+524288                 99.23
+1048576               221.22
+2097152               437.34
+4194304               971.48
+
+# OSU MPI Bandwidth Test v7.5
+# Datatype: MPI_CHAR.
+# Size      Bandwidth (MB/s)
+1                       4.60
+2                       9.11
+4                      18.19
+8                      36.60
+16                     72.67
+32                    143.85
+64                    286.56
+128                   434.91
+256                   832.93
+512                  1519.11
+1024                 1634.35
+2048                 2492.92
+4096                 3550.20
+8192                 4608.89
+16384                4735.01
+32768                4820.45
+65536                4827.54
+131072               4556.74
+262144               4384.25
+524288               4392.03
+1048576              4511.81
+2097152              4533.67
+4194304              4505.50
+
+# OSU MPI Bi-Directional Bandwidth Test v7.5
+# Datatype: MPI_CHAR.
+# Size      Bandwidth (MB/s)
+1                       6.67
+2                      13.46
+4                      26.91
+8                      53.90
+16                    107.76
+32                    212.70
+64                    417.71
+128                   575.55
+256                   882.65
+512                  1280.95
+1024                 2032.89
+2048                 3102.62
+4096                 4340.65
+8192                 5431.95
+16384                5504.91
+32768                5470.32
+65536                5502.53
+131072               5215.53
+262144               5023.17
+524288               5039.75
+1048576              5109.31
+2097152              5075.54
+4194304              4761.47
+# OSU MPI_Put Latency Test v7.5
+# Window creation: MPI_Win_allocate
+# Synchronization: MPI_Win_flush
+# Datatype: MPI_CHAR.
+# Size          Latency (us)
+1                      24.74
+2                      23.81
+4                      32.51
+8                      29.02
+16                     28.94
+32                     28.90
+64                     29.37
+128                    29.70
+256                    29.88
+512                    30.48
+1024                   31.29
+2048                   31.32
+4096                   32.22
+8192                   33.83
+16384                  36.68
+32768                  53.11
+65536                  75.26
+131072                102.43
+262144                155.10
+524288                264.91
+1048576               482.46
+2097152               912.17
+4194304              1614.06
+# OSU MPI_Get latency Test v7.5
+# Window creation: MPI_Win_allocate
+# Synchronization: MPI_Win_flush
+# Datatype: MPI_CHAR.
+# Size          Latency (us)
+1                       2.02
+2                       1.87
+4                       1.72
+8                       1.74
+16                      1.72
+32                      1.79
+64                      1.77
+128                     1.85
+256                     1.80
+512                     1.88
+1024                    2.04
+2048                    2.20
+4096                    2.70
+8192                    3.22
+16384                   4.66
+32768                   6.85
+65536                  10.86
+131072                 18.19
+262144                 40.26
+524288                120.93
+1048576               237.10
+2097152               466.98
+4194304               930.54
+# OSU MPI_Put Bandwidth Test v7.5
+# Window creation: MPI_Win_allocate
+# Synchronization: MPI_Win_flush
+# Datatype: MPI_CHAR.
+# Size      Bandwidth (MB/s)
+1                       0.13
+2                       0.24
+4                       0.47
+8                       0.94
+16                      1.89
+32                      3.78
+64                      7.52
+128                    14.96
+256                    28.84
+512                    56.72
+1024                  111.43
+2048                  218.78
+4096                  406.02
+8192                  706.11
+16384                1111.66
+32768                1575.86
+65536                1743.26
+131072               2244.86
+262144               2296.34
+524288               2366.83
+1048576              2229.67
+2097152              2290.61
+4194304              2397.69
+# OSU MPI_Get Bandwidth Test v7.5
+# Window creation: MPI_Win_allocate
+# Synchronization: MPI_Win_flush
+# Datatype: MPI_CHAR.
+# Size      Bandwidth (MB/s)
+1                       3.58
+2                       7.29
+4                      14.60
+8                      22.01
+16                     43.96
+32                     86.23
+64                    174.47
+128                   347.12
+256                   575.82
+512                  1047.62
+1024                 1728.83
+2048                 2662.28
+4096                 3559.85
+8192                 4385.09
+16384                4743.54
+32768                4941.81
+65536                5047.95
+131072               4719.43
+262144               4003.88
+524288               3929.98
+1048576              3931.79
+2097152              3940.37
+4194304              3939.19
+# OSU MPI_Accumulate latency Test v7.5
+# Window creation: MPI_Win_allocate
+# Synchronization: MPI_Win_flush
+# Datatype: MPI_CHAR.
+# Size          Latency (us)
+1                       2.37
+2                       2.20
+4                       2.32
+8                       2.61
+16                      2.58
+32                      2.41
+64                      2.48
+128                     2.66
+256                     2.76
+512                     3.09
+1024                    3.82
+2048                    5.44
+4096                    8.32
+8192                   16.99
+16384                  29.18
+32768                  50.02
+65536                  98.47
+131072                194.49
+262144                521.42
+524288               1057.58
+1048576              1427.57
+2097152              2843.84
+4194304              5702.08
+srun: Job step aborted: Waiting up to 32 seconds for job step to finish.
+slurmstepd-west7: error: *** STEP 197229.9 ON west7 CANCELLED AT 2026-06-15T19:37:52 DUE TO TIME LIMIT ***
+slurmstepd-west7: error: *** JOB 197229 ON west7 CANCELLED AT 2026-06-15T19:37:52 DUE TO TIME LIMIT ***
+
+===================================================================================
+=   BAD TERMINATION OF ONE OF YOUR APPLICATION PROCESSES
+=   PID 3004525 RUNNING AT west8
+=   EXIT CODE: 15
+=   CLEANING UP REMAINING PROCESSES
+=   YOU CAN IGNORE THE BELOW CLEANUP MESSAGES
+===================================================================================
+srun: got SIGCONT
+srun: forcing job termination
+YOUR APPLICATION TERMINATED WITH THE EXIT STRING: Terminated (signal 15)
+This typically refers to a problem with your application.
+Please see the FAQ page for debugging suggestions

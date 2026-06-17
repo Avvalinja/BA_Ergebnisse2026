@@ -1,0 +1,17 @@
+starting fresh (checkpoint will be overwritten)
+Traceback (most recent call last):
+  File "optimizer.py", line 305, in <module>
+    hpl             = hpl_cfg,
+  File "optimizer.py", line 195, in run_optimization
+    history = load_checkpoint(checkpoint_path)
+  File "optimizer.py", line 56, in load_checkpoint
+    dat = json.loads(fh.read())
+  File "/usr/lib/python2.7/json/__init__.py", line 339, in loads
+    return _default_decoder.decode(s)
+  File "/usr/lib/python2.7/json/decoder.py", line 364, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+  File "/usr/lib/python2.7/json/decoder.py", line 382, in raw_decode
+    raise ValueError("No JSON object could be decoded")
+ValueError: No JSON object could be decoded
+srun: error: west2: task 0: Exited with exit code 1
+Fertig.

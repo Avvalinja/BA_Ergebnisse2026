@@ -1,0 +1,614 @@
+starting fresh (checkpoint will be overwritten)
+startup: building 0 config(s) from ./startup
+generating 30 new environment(s) for startup
+Starting
+
+[startup_new 1/30]  uid=23ef43d05d949a15
+    openmpi@3.1.6 +wrapper-rpath +rsh ~two_level_namespace ~atomics ~fortran ~static vt=false ~pmi % intel-oneapi-compilers envmods=true cflags="-O2 -fPIC" cxxflags="-O2 -fPIC" ^ intel-oneapi-mkl +envmods ~ilp64 threads=openmp mpi_family=openmpi ~shared
+  FAIL build failed
+  --- output ---
+  [spec]    openmpi@3.1.6 +wrapper-rpath +rsh ~two_level_namespace ~atomics ~fortran ~static vt=false ~pmi % intel-oneapi-compilers envmods=true cflags="-O2 -fPIC" cxxflags="-O2 -fPIC" ^ intel-oneapi-mkl +envmods ~ilp64 threads=openmp mpi_family=openmpi ~shared
+  [env_dir] /home/julius/final/builds/23ef43d05d949a15
+  ==> Created independent environment in: /home/julius/final/builds/23ef43d05d949a15
+  ==> Activate with: spack env activate /home/julius/final/builds/23ef43d05d949a15
+  ==> Adding intel-oneapi-compilers+envmods to environment /home/julius/final/builds/23ef43d05d949a15
+  ==> Found no new compilers
+  ==> Compilers are defined in the following files:
+      /home/julius/.spack/packages.yaml
+  /home/julius/spack/opt/spack/linux-westmere/intel-oneapi-compilers-2025.3.1-y2wblnddnjkgxd675ctim7nesvg4tdqb
+  2025.3.1
+  ==> Adding openmpi@3.1.6 cflags='-O2 -fPIC' cxxflags='-O2 -fPIC' ~atomics~fortran~pmi+rsh~static~two_level_namespace~vt+wrapper-rpath %oneapi@2025.3.1 to environment /home/julius/final/builds/23ef43d05d949a15
+  ==> Adding intel-oneapi-mkl cflags='-O2 -fPIC' cxxflags='-O2 -fPIC' +envmods~ilp64~shared mpi_family=openmpi threads=openmp %oneapi@2025.3.1 to environment /home/julius/final/builds/23ef43d05d949a15
+  [batch phase3] FAILED: Spack-Build fehlgeschlagen
+  --------------
+
+[startup_new 2/30]  uid=b7ffe33d6ef5ebf7
+    openmpi@3.1.6 +wrapper-rpath +atomics fabrics=ucx +fortran ~static ~pmi % gcc languages=c,c++,fortran ~mold +graphite nvptx=false +binutils cflags="-O3 -march=native" cxxflags="-O3 -march=native" fflags="-O3 -march=native" ^ openblas ~bignuma ~ilp64 ~pic +locking ~ipo build_type=Release +fortran threads=openmp +shared consistent_fpcsr=false symbol_suffix=none
+  FAIL build failed
+  --- output ---
+  [spec]    openmpi@3.1.6 +wrapper-rpath +atomics fabrics=ucx +fortran ~static ~pmi % gcc languages=c,c++,fortran ~mold +graphite nvptx=false +binutils cflags="-O3 -march=native" cxxflags="-O3 -march=native" fflags="-O3 -march=native" ^ openblas ~bignuma ~ilp64 ~pic +locking ~ipo build_type=Release +fortran threads=openmp +shared consistent_fpcsr=false symbol_suffix=none
+  [env_dir] /home/julius/final/builds/b7ffe33d6ef5ebf7
+  ==> Created independent environment in: /home/julius/final/builds/b7ffe33d6ef5ebf7
+  ==> Activate with: spack env activate /home/julius/final/builds/b7ffe33d6ef5ebf7
+  ==> Adding gcc+binutils+graphite~mold~nvptx languages='c,c++,fortran' to environment /home/julius/final/builds/b7ffe33d6ef5ebf7
+  ==> Found no new compilers
+  ==> Compilers are defined in the following files:
+      /home/julius/.spack/packages.yaml
+  /home/julius/spack/opt/spack/linux-westmere/gcc-15.2.0-5vrarsdjwtps4ghtcktelz3mukzilidj
+  15.2.0
+  ==> Adding openmpi@3.1.6 cflags='-O3 -march=native' cxxflags='-O3 -march=native' fflags='-O3 -march=native' +atomics+fortran~pmi~static+wrapper-rpath fabrics=ucx %gcc@15.2.0 to environment /home/julius/final/builds/b7ffe33d6ef5ebf7
+  ==> Adding openblas cflags='-O3 -march=native' cxxflags='-O3 -march=native' fflags='-O3 -march=native' ~bignuma~consistent_fpcsr+fortran~ilp64~ipo+locking~pic+shared build_type=Release symbol_suffix=none threads=openmp %gcc@15.2.0 to environment /home/julius/final/builds/b7ffe33d6ef5ebf7
+  [batch phase3] FAILED: Spack-Build fehlgeschlagen
+  --------------
+
+[startup_new 3/30]  uid=1b6fc27a4ad6b1b4
+    mvapich@4.0 build_system=autotools regcache=false debug=false threads=multiple wrapperrpath=false % gcc build_system=autotools nvptx=false +strip ~mold build_type=Release ~binutils cflags="-O3 -march=native" cxxflags="-O3 -march=native" fflags="-O3 -march=native" ^ openblas ~bignuma ~locking ~ilp64 ~pic ~dynamic_dispatch ~ipo build_type=Release ~fortran threads=openmp symbol_suffix=none
+  FAIL build failed
+  --- output ---
+  [spec]    mvapich@4.0 build_system=autotools regcache=false debug=false threads=multiple wrapperrpath=false % gcc build_system=autotools nvptx=false +strip ~mold build_type=Release ~binutils cflags="-O3 -march=native" cxxflags="-O3 -march=native" fflags="-O3 -march=native" ^ openblas ~bignuma ~locking ~ilp64 ~pic ~dynamic_dispatch ~ipo build_type=Release ~fortran threads=openmp symbol_suffix=none
+  [env_dir] /home/julius/final/builds/1b6fc27a4ad6b1b4
+  ==> Created independent environment in: /home/julius/final/builds/1b6fc27a4ad6b1b4
+  ==> Activate with: spack env activate /home/julius/final/builds/1b6fc27a4ad6b1b4
+  ==> Adding gcc~binutils~mold~nvptx+strip build_system=autotools build_type=Release to environment /home/julius/final/builds/1b6fc27a4ad6b1b4
+  ==> Found no new compilers
+  ==> Compilers are defined in the following files:
+      /home/julius/.spack/packages.yaml
+  /home/julius/spack/opt/spack/linux-westmere/gcc-15.2.0-brkbbyanacfqhhq4kegzdjeosfhodou4
+  15.2.0
+  ==> Adding mvapich@4.0 cflags='-O3 -march=native' cxxflags='-O3 -march=native' fflags='-O3 -march=native' ~debug~regcache~wrapperrpath build_system=autotools threads=multiple %gcc@15.2.0 to environment /home/julius/final/builds/1b6fc27a4ad6b1b4
+  ==> Adding openblas cflags='-O3 -march=native' cxxflags='-O3 -march=native' fflags='-O3 -march=native' ~bignuma~dynamic_dispatch~fortran~ilp64~ipo~locking~pic build_type=Release symbol_suffix=none threads=openmp %gcc@15.2.0 to environment /home/julius/final/builds/1b6fc27a4ad6b1b4
+  [batch phase3] FAILED: Spack-Build fehlgeschlagen
+  --------------
+
+[startup_new 4/30]  uid=230d4fa613762751
+    mvapich@4.0 build_system=autotools regcache=true threads=multiple file_systems=auto wrapperrpath=false % gcc ~bootstrap languages=c,c++,fortran +graphite nvptx=false ~strip ~mold build_type=Release ~binutils cppflags="-DNDEBUG" cflags="-O3" cxxflags="-O3" ^ openblas build_system=cmake ~bignuma ~ilp64 +pic +locking ~ipo build_type=Release ~fortran threads=openmp +shared consistent_fpcsr=false symbol_suffix=none
+  FAIL build failed
+  --- output ---
+  [spec]    mvapich@4.0 build_system=autotools regcache=true threads=multiple file_systems=auto wrapperrpath=false % gcc ~bootstrap languages=c,c++,fortran +graphite nvptx=false ~strip ~mold build_type=Release ~binutils cppflags="-DNDEBUG" cflags="-O3" cxxflags="-O3" ^ openblas build_system=cmake ~bignuma ~ilp64 +pic +locking ~ipo build_type=Release ~fortran threads=openmp +shared consistent_fpcsr=false symbol_suffix=none
+  [env_dir] /home/julius/final/builds/230d4fa613762751
+  ==> Created independent environment in: /home/julius/final/builds/230d4fa613762751
+  ==> Activate with: spack env activate /home/julius/final/builds/230d4fa613762751
+  ==> Adding gcc~binutils~bootstrap+graphite~mold~nvptx~strip build_type=Release languages='c,c++,fortran' to environment /home/julius/final/builds/230d4fa613762751
+  ==> Found no new compilers
+  ==> Compilers are defined in the following files:
+      /home/julius/.spack/packages.yaml
+  /home/julius/spack/opt/spack/linux-westmere/gcc-15.2.0-dpl2lzwu4gx3vfqp6bhixbhisqmejwko
+  15.2.0
+  ==> Adding mvapich@4.0 cflags=-O3 cppflags=-DNDEBUG cxxflags=-O3 +regcache~wrapperrpath build_system=autotools file_systems=auto threads=multiple %gcc@15.2.0 to environment /home/julius/final/builds/230d4fa613762751
+  ==> Adding openblas cflags=-O3 cppflags=-DNDEBUG cxxflags=-O3 ~bignuma~consistent_fpcsr~fortran~ilp64~ipo+locking+pic+shared build_system=cmake build_type=Release symbol_suffix=none threads=openmp %gcc@15.2.0 to environment /home/julius/final/builds/230d4fa613762751
+  [batch phase3] FAILED: Spack-Build fehlgeschlagen
+  --------------
+
+[startup_new 5/30]  uid=67f93a5b6712f9e5
+    openmpi@3.1.6 +wrapper-rpath ~romio schedulers=none ~atomics legacylaunchers=true ~pmi % intel-oneapi-compilers envmods=true cflags="-O3" cxxflags="-O3" fflags="-O3" ^ intel-oneapi-mkl mpi_family=openmpi ~ilp64 ~cluster threads=none +envmods ~shared
+  FAIL build failed
+  --- output ---
+  [spec]    openmpi@3.1.6 +wrapper-rpath ~romio schedulers=none ~atomics legacylaunchers=true ~pmi % intel-oneapi-compilers envmods=true cflags="-O3" cxxflags="-O3" fflags="-O3" ^ intel-oneapi-mkl mpi_family=openmpi ~ilp64 ~cluster threads=none +envmods ~shared
+  [env_dir] /home/julius/final/builds/67f93a5b6712f9e5
+  ==> Created independent environment in: /home/julius/final/builds/67f93a5b6712f9e5
+  ==> Activate with: spack env activate /home/julius/final/builds/67f93a5b6712f9e5
+  ==> Adding intel-oneapi-compilers+envmods to environment /home/julius/final/builds/67f93a5b6712f9e5
+  ==> Found no new compilers
+  ==> Compilers are defined in the following files:
+      /home/julius/.spack/packages.yaml
+  /home/julius/spack/opt/spack/linux-westmere/intel-oneapi-compilers-2025.3.1-y2wblnddnjkgxd675ctim7nesvg4tdqb
+  2025.3.1
+  ==> Adding openmpi@3.1.6 cflags=-O3 cxxflags=-O3 fflags=-O3 ~atomics+legacylaunchers~pmi~romio+wrapper-rpath schedulers=none %oneapi@2025.3.1 to environment /home/julius/final/builds/67f93a5b6712f9e5
+  ==> Adding intel-oneapi-mkl cflags=-O3 cxxflags=-O3 fflags=-O3 ~cluster+envmods~ilp64~shared mpi_family=openmpi threads=none %oneapi@2025.3.1 to environment /home/julius/final/builds/67f93a5b6712f9e5
+  [batch phase3] FAILED: Spack-Build fehlgeschlagen
+  --------------
+
+[startup_new 6/30]  uid=b92570800a269ee4
+    mvapich@4.0 wrapperrpath=true debug=false threads=multiple netmod=ofi file_systems=auto % gcc build_system=autotools ~bootstrap languages=c,c++,fortran nvptx=false +strip ~mold +binutils cflags="-O3" cxxflags="-O3" ^ openblas build_system=cmake ~bignuma +locking ~ilp64 ~dynamic_dispatch ~ipo build_type=Release +fortran +shared symbol_suffix=none
+  FAIL build failed
+  --- output ---
+  [spec]    mvapich@4.0 wrapperrpath=true debug=false threads=multiple netmod=ofi file_systems=auto % gcc build_system=autotools ~bootstrap languages=c,c++,fortran nvptx=false +strip ~mold +binutils cflags="-O3" cxxflags="-O3" ^ openblas build_system=cmake ~bignuma +locking ~ilp64 ~dynamic_dispatch ~ipo build_type=Release +fortran +shared symbol_suffix=none
+  [env_dir] /home/julius/final/builds/b92570800a269ee4
+  ==> Created independent environment in: /home/julius/final/builds/b92570800a269ee4
+  ==> Activate with: spack env activate /home/julius/final/builds/b92570800a269ee4
+  ==> Adding gcc+binutils~bootstrap~mold~nvptx+strip build_system=autotools languages='c,c++,fortran' to environment /home/julius/final/builds/b92570800a269ee4
+  ==> Found no new compilers
+  ==> Compilers are defined in the following files:
+      /home/julius/.spack/packages.yaml
+  /home/julius/spack/opt/spack/linux-westmere/gcc-15.2.0-utlzc2rchjsvcuu7xsgracralgwa64ts
+  15.2.0
+  ==> Adding mvapich@4.0 cflags=-O3 cxxflags=-O3 ~debug+wrapperrpath file_systems=auto netmod=ofi threads=multiple %gcc@15.2.0 to environment /home/julius/final/builds/b92570800a269ee4
+  ==> Adding openblas cflags=-O3 cxxflags=-O3 ~bignuma~dynamic_dispatch+fortran~ilp64~ipo+locking+shared build_system=cmake build_type=Release symbol_suffix=none %gcc@15.2.0 to environment /home/julius/final/builds/b92570800a269ee4
+  [batch phase3] FAILED: Spack-Build fehlgeschlagen
+  --------------
+
+[startup_new 7/30]  uid=910654bc8ba62d1c
+    mvapich@4.0 build_system=autotools regcache=true wrapperrpath=true netmod=ofi debug=false file_systems=auto % intel-oneapi-compilers envmods=true cflags="-O3 -fPIC" cxxflags="-O3 -fPIC" ^ intel-oneapi-mkl mpi_family=openmpi +cluster threads=none ~envmods +gfortran +shared
+  FAIL build failed
+  --- output ---
+  [spec]    mvapich@4.0 build_system=autotools regcache=true wrapperrpath=true netmod=ofi debug=false file_systems=auto % intel-oneapi-compilers envmods=true cflags="-O3 -fPIC" cxxflags="-O3 -fPIC" ^ intel-oneapi-mkl mpi_family=openmpi +cluster threads=none ~envmods +gfortran +shared
+  [env_dir] /home/julius/final/builds/910654bc8ba62d1c
+  ==> Created independent environment in: /home/julius/final/builds/910654bc8ba62d1c
+  ==> Activate with: spack env activate /home/julius/final/builds/910654bc8ba62d1c
+  ==> Adding intel-oneapi-compilers+envmods to environment /home/julius/final/builds/910654bc8ba62d1c
+  ==> Found no new compilers
+  ==> Compilers are defined in the following files:
+      /home/julius/.spack/packages.yaml
+  /home/julius/spack/opt/spack/linux-westmere/intel-oneapi-compilers-2025.3.1-y2wblnddnjkgxd675ctim7nesvg4tdqb
+  2025.3.1
+  ==> Adding mvapich@4.0 cflags='-O3 -fPIC' cxxflags='-O3 -fPIC' ~debug+regcache+wrapperrpath build_system=autotools file_systems=auto netmod=ofi %oneapi@2025.3.1 to environment /home/julius/final/builds/910654bc8ba62d1c
+  ==> Adding intel-oneapi-mkl cflags='-O3 -fPIC' cxxflags='-O3 -fPIC' +cluster~envmods+gfortran+shared mpi_family=openmpi threads=none %oneapi@2025.3.1 to environment /home/julius/final/builds/910654bc8ba62d1c
+  [batch phase3] FAILED: Spack-Build fehlgeschlagen
+  --------------
+
+[startup_new 8/30]  uid=cf45a9a196971c96
+    mvapich@4.0 build_system=autotools regcache=true netmod=ofi debug=false file_systems=auto % intel-oneapi-compilers envmods=false cppflags="-DNDEBUG" cflags="-O3" cxxflags="-O3" ^ intel-oneapi-mkl +envmods threads=openmp mpi_family=openmpi ~shared
+  FAIL build failed
+  --- output ---
+  [spec]    mvapich@4.0 build_system=autotools regcache=true netmod=ofi debug=false file_systems=auto % intel-oneapi-compilers envmods=false cppflags="-DNDEBUG" cflags="-O3" cxxflags="-O3" ^ intel-oneapi-mkl +envmods threads=openmp mpi_family=openmpi ~shared
+  [env_dir] /home/julius/final/builds/cf45a9a196971c96
+  ==> Created independent environment in: /home/julius/final/builds/cf45a9a196971c96
+  ==> Activate with: spack env activate /home/julius/final/builds/cf45a9a196971c96
+  ==> Adding intel-oneapi-compilers~envmods to environment /home/julius/final/builds/cf45a9a196971c96
+  ==> Found no new compilers
+  ==> Compilers are defined in the following files:
+      /home/julius/.spack/packages.yaml
+  /home/julius/spack/opt/spack/linux-westmere/intel-oneapi-compilers-2025.3.1-m4ycooniq4edgknc2ywc2dlk4xgwp56l
+  2025.3.1
+  ==> Adding mvapich@4.0 cflags=-O3 cppflags=-DNDEBUG cxxflags=-O3 ~debug+regcache build_system=autotools file_systems=auto netmod=ofi %oneapi@2025.3.1 to environment /home/julius/final/builds/cf45a9a196971c96
+  ==> Adding intel-oneapi-mkl cflags=-O3 cppflags=-DNDEBUG cxxflags=-O3 +envmods~shared mpi_family=openmpi threads=openmp %oneapi@2025.3.1 to environment /home/julius/final/builds/cf45a9a196971c96
+  [batch phase3] FAILED: Spack-Build fehlgeschlagen
+  --------------
+
+[startup_new 9/30]  uid=402a98110252f97e
+    openmpi@3.1.6 ~wrapper-rpath ~rsh ~two_level_namespace ~atomics ~pmi ~static ~romio fabrics=ucx % gcc languages=c,c++,fortran ~bootstrap nvptx=false ~binutils ~strip cflags="-O3 -fPIC" cxxflags="-O3 -fPIC" ^ openblas build_system=cmake ~locking ~ilp64 +pic ~dynamic_dispatch ~ipo threads=openmp consistent_fpcsr=false build_type=Release
+  FAIL build failed
+  --- output ---
+  [spec]    openmpi@3.1.6 ~wrapper-rpath ~rsh ~two_level_namespace ~atomics ~pmi ~static ~romio fabrics=ucx % gcc languages=c,c++,fortran ~bootstrap nvptx=false ~binutils ~strip cflags="-O3 -fPIC" cxxflags="-O3 -fPIC" ^ openblas build_system=cmake ~locking ~ilp64 +pic ~dynamic_dispatch ~ipo threads=openmp consistent_fpcsr=false build_type=Release
+  [env_dir] /home/julius/final/builds/402a98110252f97e
+  ==> Created independent environment in: /home/julius/final/builds/402a98110252f97e
+  ==> Activate with: spack env activate /home/julius/final/builds/402a98110252f97e
+  ==> Adding gcc~binutils~bootstrap~nvptx~strip languages='c,c++,fortran' to environment /home/julius/final/builds/402a98110252f97e
+  ==> Found no new compilers
+  ==> Compilers are defined in the following files:
+      /home/julius/.spack/packages.yaml
+  /home/julius/spack/opt/spack/linux-westmere/gcc-15.2.0-t57wk6n7h2rfzkmcxudchsc4sptma2vb
+  15.2.0
+  ==> Adding openmpi@3.1.6 cflags='-O3 -fPIC' cxxflags='-O3 -fPIC' ~atomics~pmi~romio~rsh~static~two_level_namespace~wrapper-rpath fabrics=ucx %gcc@15.2.0 to environment /home/julius/final/builds/402a98110252f97e
+  ==> Adding openblas cflags='-O3 -fPIC' cxxflags='-O3 -fPIC' ~consistent_fpcsr~dynamic_dispatch~ilp64~ipo~locking+pic build_system=cmake build_type=Release threads=openmp %gcc@15.2.0 to environment /home/julius/final/builds/402a98110252f97e
+  [batch phase3] FAILED: Spack-Build fehlgeschlagen
+  --------------
+
+[startup_new 10/30]  uid=c0172624b51980a9
+    openmpi@3.1.6 +wrapper-rpath ~romio ~rsh ~atomics +fortran vt=false schedulers=none legacylaunchers=true fabrics=ucx % gcc build_system=autotools ~bootstrap languages=c,c++,fortran +strip ~mold build_type=Release ^ openblas build_system=cmake ~locking ~ilp64 ~dynamic_dispatch ~ipo +fortran threads=openmp +shared symbol_suffix=none
+  FAIL build failed
+  --- output ---
+  [spec]    openmpi@3.1.6 +wrapper-rpath ~romio ~rsh ~atomics +fortran vt=false schedulers=none legacylaunchers=true fabrics=ucx % gcc build_system=autotools ~bootstrap languages=c,c++,fortran +strip ~mold build_type=Release ^ openblas build_system=cmake ~locking ~ilp64 ~dynamic_dispatch ~ipo +fortran threads=openmp +shared symbol_suffix=none
+  [env_dir] /home/julius/final/builds/c0172624b51980a9
+  ==> Created independent environment in: /home/julius/final/builds/c0172624b51980a9
+  ==> Activate with: spack env activate /home/julius/final/builds/c0172624b51980a9
+  ==> Adding gcc~bootstrap~mold+strip build_system=autotools build_type=Release languages='c,c++,fortran' to environment /home/julius/final/builds/c0172624b51980a9
+  ==> Found no new compilers
+  ==> Compilers are defined in the following files:
+      /home/julius/.spack/packages.yaml
+  /home/julius/spack/opt/spack/linux-westmere/gcc-15.2.0-jazusqud5zbh6lmr7l2pt5tzornq4nwz
+  15.2.0
+  ==> Adding openmpi@3.1.6~atomics+fortran+legacylaunchers~romio~rsh~vt+wrapper-rpath fabrics=ucx schedulers=none %gcc@15.2.0 to environment /home/julius/final/builds/c0172624b51980a9
+  ==> Adding openblas~dynamic_dispatch+fortran~ilp64~ipo~locking+shared build_system=cmake symbol_suffix=none threads=openmp %gcc@15.2.0 to environment /home/julius/final/builds/c0172624b51980a9
+  [batch phase3] FAILED: Spack-Build fehlgeschlagen
+  --------------
+
+[startup_new 11/30]  uid=4bd66ffb603f74b3
+    openmpi@3.1.6 ~wrapper-rpath ~romio +rsh +atomics +fortran ~static legacylaunchers=true +pmi % intel-oneapi-compilers envmods=true cflags="-O2" cxxflags="-O2" ^ intel-oneapi-mkl mpi_family=openmpi ~ilp64 ~cluster threads=openmp +gfortran ~envmods
+  FAIL build failed
+  --- output ---
+  [spec]    openmpi@3.1.6 ~wrapper-rpath ~romio +rsh +atomics +fortran ~static legacylaunchers=true +pmi % intel-oneapi-compilers envmods=true cflags="-O2" cxxflags="-O2" ^ intel-oneapi-mkl mpi_family=openmpi ~ilp64 ~cluster threads=openmp +gfortran ~envmods
+  [env_dir] /home/julius/final/builds/4bd66ffb603f74b3
+  ==> Created independent environment in: /home/julius/final/builds/4bd66ffb603f74b3
+  ==> Activate with: spack env activate /home/julius/final/builds/4bd66ffb603f74b3
+  ==> Adding intel-oneapi-compilers+envmods to environment /home/julius/final/builds/4bd66ffb603f74b3
+  ==> Found no new compilers
+  ==> Compilers are defined in the following files:
+      /home/julius/.spack/packages.yaml
+  /home/julius/spack/opt/spack/linux-westmere/intel-oneapi-compilers-2025.3.1-y2wblnddnjkgxd675ctim7nesvg4tdqb
+  2025.3.1
+  ==> Adding openmpi@3.1.6 cflags=-O2 cxxflags=-O2 +atomics+fortran+legacylaunchers+pmi~romio+rsh~static~wrapper-rpath %oneapi@2025.3.1 to environment /home/julius/final/builds/4bd66ffb603f74b3
+  ==> Adding intel-oneapi-mkl cflags=-O2 cxxflags=-O2 ~cluster~envmods+gfortran~ilp64 mpi_family=openmpi threads=openmp %oneapi@2025.3.1 to environment /home/julius/final/builds/4bd66ffb603f74b3
+  [batch phase3] FAILED: Spack-Build fehlgeschlagen
+  --------------
+
+[startup_new 12/30]  uid=aa008a6b59205c56
+    mpich wrapperrpath=true device=ch4 +hwloc pmi=pmi2 +fortran % gcc build_system=autotools ~bootstrap languages=c,c++,fortran nvptx=false ~mold build_type=Release +binutils cflags="-O3 -march=native" cxxflags="-O3 -march=native" ^ openblas ~bignuma ~ilp64 ~pic ~locking ~ipo threads=openmp +shared consistent_fpcsr=false symbol_suffix=none
+  FAIL build failed
+  --- output ---
+  [spec]    mpich wrapperrpath=true device=ch4 +hwloc pmi=pmi2 +fortran % gcc build_system=autotools ~bootstrap languages=c,c++,fortran nvptx=false ~mold build_type=Release +binutils cflags="-O3 -march=native" cxxflags="-O3 -march=native" ^ openblas ~bignuma ~ilp64 ~pic ~locking ~ipo threads=openmp +shared consistent_fpcsr=false symbol_suffix=none
+  [env_dir] /home/julius/final/builds/aa008a6b59205c56
+  ==> Created independent environment in: /home/julius/final/builds/aa008a6b59205c56
+  ==> Activate with: spack env activate /home/julius/final/builds/aa008a6b59205c56
+  ==> Adding gcc+binutils~bootstrap~mold~nvptx build_system=autotools build_type=Release languages='c,c++,fortran' to environment /home/julius/final/builds/aa008a6b59205c56
+  ==> Found no new compilers
+  ==> Compilers are defined in the following files:
+      /home/julius/.spack/packages.yaml
+  /home/julius/spack/opt/spack/linux-westmere/gcc-15.2.0-naxczabsuak5j3owp3x54n3e4fud3rch
+  15.2.0
+  ==> Adding mpich cflags='-O3 -march=native' cxxflags='-O3 -march=native' +fortran+hwloc+wrapperrpath device=ch4 pmi=pmi2 %gcc@15.2.0 to environment /home/julius/final/builds/aa008a6b59205c56
+  ==> Adding openblas cflags='-O3 -march=native' cxxflags='-O3 -march=native' ~bignuma~consistent_fpcsr~ilp64~ipo~locking~pic+shared symbol_suffix=none threads=openmp %gcc@15.2.0 to environment /home/julius/final/builds/aa008a6b59205c56
+  [batch phase3] FAILED: Spack-Build fehlgeschlagen
+  --------------
+
+[startup_new 13/30]  uid=2ca4898fd156b764
+    openmpi@3.1.6 schedulers=slurm ~two_level_namespace ~atomics ~fortran ~static vt=false +pmi % gcc build_system=autotools +bootstrap languages=c,c++,fortran ~graphite +strip build_type=Release ~binutils cflags="-O2" cxxflags="-O2" ^ openblas ~dynamic_dispatch ~ilp64 +pic ~locking build_type=Release +shared symbol_suffix=none
+  FAIL build failed
+  --- output ---
+  [spec]    openmpi@3.1.6 schedulers=slurm ~two_level_namespace ~atomics ~fortran ~static vt=false +pmi % gcc build_system=autotools +bootstrap languages=c,c++,fortran ~graphite +strip build_type=Release ~binutils cflags="-O2" cxxflags="-O2" ^ openblas ~dynamic_dispatch ~ilp64 +pic ~locking build_type=Release +shared symbol_suffix=none
+  [env_dir] /home/julius/final/builds/2ca4898fd156b764
+  ==> Created independent environment in: /home/julius/final/builds/2ca4898fd156b764
+  ==> Activate with: spack env activate /home/julius/final/builds/2ca4898fd156b764
+  ==> Adding gcc~binutils+bootstrap~graphite+strip build_system=autotools build_type=Release languages='c,c++,fortran' to environment /home/julius/final/builds/2ca4898fd156b764
+  ==> Found no new compilers
+  ==> Compilers are defined in the following files:
+      /home/julius/.spack/packages.yaml
+  /home/julius/spack/opt/spack/linux-westmere/gcc-15.2.0-brkbbyanacfqhhq4kegzdjeosfhodou4
+  15.2.0
+  ==> Adding openmpi@3.1.6 cflags=-O2 cxxflags=-O2 ~atomics~fortran+pmi~static~two_level_namespace~vt schedulers=slurm %gcc@15.2.0 to environment /home/julius/final/builds/2ca4898fd156b764
+  ==> Adding openblas cflags=-O2 cxxflags=-O2 ~dynamic_dispatch~ilp64~locking+pic+shared build_type=Release symbol_suffix=none %gcc@15.2.0 to environment /home/julius/final/builds/2ca4898fd156b764
+  [batch phase3] FAILED: Spack-Build fehlgeschlagen
+  --------------
+
+[startup_new 14/30]  uid=c6eb390a21934420
+    openmpi@3.1.6 ~wrapper-rpath schedulers=none ~two_level_namespace ~pmi +fortran vt=false legacylaunchers=true fabrics=ucx % intel-oneapi-compilers envmods=true ^ intel-oneapi-mkl ~cluster threads=none mpi_family=openmpi ~envmods +gfortran ~shared ~ilp64
+  FAIL build failed
+  --- output ---
+  [spec]    openmpi@3.1.6 ~wrapper-rpath schedulers=none ~two_level_namespace ~pmi +fortran vt=false legacylaunchers=true fabrics=ucx % intel-oneapi-compilers envmods=true ^ intel-oneapi-mkl ~cluster threads=none mpi_family=openmpi ~envmods +gfortran ~shared ~ilp64
+  [env_dir] /home/julius/final/builds/c6eb390a21934420
+  ==> Created independent environment in: /home/julius/final/builds/c6eb390a21934420
+  ==> Activate with: spack env activate /home/julius/final/builds/c6eb390a21934420
+  ==> Adding intel-oneapi-compilers+envmods to environment /home/julius/final/builds/c6eb390a21934420
+  ==> Found no new compilers
+  ==> Compilers are defined in the following files:
+      /home/julius/.spack/packages.yaml
+  /home/julius/spack/opt/spack/linux-westmere/intel-oneapi-compilers-2025.3.1-y2wblnddnjkgxd675ctim7nesvg4tdqb
+  2025.3.1
+  ==> Adding openmpi@3.1.6+fortran+legacylaunchers~pmi~two_level_namespace~vt~wrapper-rpath fabrics=ucx schedulers=none %oneapi@2025.3.1 to environment /home/julius/final/builds/c6eb390a21934420
+  ==> Adding intel-oneapi-mkl~cluster~envmods+gfortran~ilp64~shared mpi_family=openmpi threads=none %oneapi@2025.3.1 to environment /home/julius/final/builds/c6eb390a21934420
+  [batch phase3] FAILED: Spack-Build fehlgeschlagen
+  --------------
+
+[startup_new 15/30]  uid=cddc1dcad7d49e65
+    mvapich@4.0 build_system=autotools wrapperrpath=true threads=multiple netmod=ofi file_systems=auto % intel-oneapi-compilers envmods=false cflags="-O3 -march=native" cxxflags="-O3 -march=native" ^ intel-oneapi-mkl +shared ~gfortran mpi_family=openmpi +envmods ~cluster
+  FAIL build failed
+  --- output ---
+  [spec]    mvapich@4.0 build_system=autotools wrapperrpath=true threads=multiple netmod=ofi file_systems=auto % intel-oneapi-compilers envmods=false cflags="-O3 -march=native" cxxflags="-O3 -march=native" ^ intel-oneapi-mkl +shared ~gfortran mpi_family=openmpi +envmods ~cluster
+  [env_dir] /home/julius/final/builds/cddc1dcad7d49e65
+  ==> Created independent environment in: /home/julius/final/builds/cddc1dcad7d49e65
+  ==> Activate with: spack env activate /home/julius/final/builds/cddc1dcad7d49e65
+  ==> Adding intel-oneapi-compilers~envmods to environment /home/julius/final/builds/cddc1dcad7d49e65
+  ==> Found no new compilers
+  ==> Compilers are defined in the following files:
+      /home/julius/.spack/packages.yaml
+  /home/julius/spack/opt/spack/linux-westmere/intel-oneapi-compilers-2025.3.1-m4ycooniq4edgknc2ywc2dlk4xgwp56l
+  2025.3.1
+  ==> Adding mvapich@4.0 cflags='-O3 -march=native' cxxflags='-O3 -march=native' +wrapperrpath build_system=autotools file_systems=auto netmod=ofi threads=multiple %oneapi@2025.3.1 to environment /home/julius/final/builds/cddc1dcad7d49e65
+  ==> Adding intel-oneapi-mkl cflags='-O3 -march=native' cxxflags='-O3 -march=native' ~cluster+envmods~gfortran+shared mpi_family=openmpi %oneapi@2025.3.1 to environment /home/julius/final/builds/cddc1dcad7d49e65
+  [batch phase3] FAILED: Spack-Build fehlgeschlagen
+  --------------
+
+[startup_new 16/30]  uid=b85dc3e829110c3c
+    mvapich@4.0 build_system=autotools regcache=true threads=multiple netmod=ofi wrapperrpath=true % intel-oneapi-compilers envmods=true ^ intel-oneapi-mkl ~ilp64 threads=openmp mpi_family=openmpi +gfortran
+  FAIL build failed
+  --- output ---
+  [spec]    mvapich@4.0 build_system=autotools regcache=true threads=multiple netmod=ofi wrapperrpath=true % intel-oneapi-compilers envmods=true ^ intel-oneapi-mkl ~ilp64 threads=openmp mpi_family=openmpi +gfortran
+  [env_dir] /home/julius/final/builds/b85dc3e829110c3c
+  ==> Created independent environment in: /home/julius/final/builds/b85dc3e829110c3c
+  ==> Activate with: spack env activate /home/julius/final/builds/b85dc3e829110c3c
+  ==> Adding intel-oneapi-compilers+envmods to environment /home/julius/final/builds/b85dc3e829110c3c
+  ==> Found no new compilers
+  ==> Compilers are defined in the following files:
+      /home/julius/.spack/packages.yaml
+  /home/julius/spack/opt/spack/linux-westmere/intel-oneapi-compilers-2025.3.1-y2wblnddnjkgxd675ctim7nesvg4tdqb
+  2025.3.1
+  ==> Adding mvapich@4.0+regcache+wrapperrpath build_system=autotools netmod=ofi threads=multiple %oneapi@2025.3.1 to environment /home/julius/final/builds/b85dc3e829110c3c
+  ==> Adding intel-oneapi-mkl+gfortran~ilp64 mpi_family=openmpi threads=openmp %oneapi@2025.3.1 to environment /home/julius/final/builds/b85dc3e829110c3c
+  [batch phase3] FAILED: Spack-Build fehlgeschlagen
+  --------------
+
+[startup_new 17/30]  uid=07e21e40368d020b
+    openmpi@3.1.6 +wrapper-rpath +fortran schedulers=slurm +atomics fabrics=ucx % gcc languages=c,c++,fortran +graphite nvptx=false ~strip ~mold build_type=Release cflags="-O3 -march=native" cxxflags="-O3 -march=native" ^ openblas build_system=cmake ~bignuma ~locking ~ilp64 +pic ~dynamic_dispatch ~fortran threads=openmp +shared consistent_fpcsr=false symbol_suffix=none
+  FAIL build failed
+  --- output ---
+  [spec]    openmpi@3.1.6 +wrapper-rpath +fortran schedulers=slurm +atomics fabrics=ucx % gcc languages=c,c++,fortran +graphite nvptx=false ~strip ~mold build_type=Release cflags="-O3 -march=native" cxxflags="-O3 -march=native" ^ openblas build_system=cmake ~bignuma ~locking ~ilp64 +pic ~dynamic_dispatch ~fortran threads=openmp +shared consistent_fpcsr=false symbol_suffix=none
+  [env_dir] /home/julius/final/builds/07e21e40368d020b
+  ==> Created independent environment in: /home/julius/final/builds/07e21e40368d020b
+  ==> Activate with: spack env activate /home/julius/final/builds/07e21e40368d020b
+  ==> Adding gcc+graphite~mold~nvptx~strip build_type=Release languages='c,c++,fortran' to environment /home/julius/final/builds/07e21e40368d020b
+  ==> Found no new compilers
+  ==> Compilers are defined in the following files:
+      /home/julius/.spack/packages.yaml
+  /home/julius/spack/opt/spack/linux-westmere/gcc-15.2.0-yvanpssizwvpywmejvsrrxlrab7yb6ev
+  15.2.0
+  ==> Adding openmpi@3.1.6 cflags='-O3 -march=native' cxxflags='-O3 -march=native' +atomics+fortran+wrapper-rpath fabrics=ucx schedulers=slurm %gcc@15.2.0 to environment /home/julius/final/builds/07e21e40368d020b
+  ==> Adding openblas cflags='-O3 -march=native' cxxflags='-O3 -march=native' ~bignuma~consistent_fpcsr~dynamic_dispatch~fortran~ilp64~locking+pic+shared build_system=cmake symbol_suffix=none threads=openmp %gcc@15.2.0 to environment /home/julius/final/builds/07e21e40368d020b
+  [batch phase3] FAILED: Spack-Build fehlgeschlagen
+  --------------
+
+[startup_new 18/30]  uid=08d7f303060e7166
+    mvapich@4.0 build_system=autotools regcache=false netmod=ofi wrapperrpath=true file_systems=auto % intel-oneapi-compilers envmods=false cflags="-O3 -march=native" cxxflags="-O3 -march=native" fflags="-O3 -march=native" ^ intel-oneapi-mkl ~shared ~ilp64 threads=none mpi_family=openmpi
+  FAIL build failed
+  --- output ---
+  [spec]    mvapich@4.0 build_system=autotools regcache=false netmod=ofi wrapperrpath=true file_systems=auto % intel-oneapi-compilers envmods=false cflags="-O3 -march=native" cxxflags="-O3 -march=native" fflags="-O3 -march=native" ^ intel-oneapi-mkl ~shared ~ilp64 threads=none mpi_family=openmpi
+  [env_dir] /home/julius/final/builds/08d7f303060e7166
+  ==> Created independent environment in: /home/julius/final/builds/08d7f303060e7166
+  ==> Activate with: spack env activate /home/julius/final/builds/08d7f303060e7166
+  ==> Adding intel-oneapi-compilers~envmods to environment /home/julius/final/builds/08d7f303060e7166
+  ==> Found no new compilers
+  ==> Compilers are defined in the following files:
+      /home/julius/.spack/packages.yaml
+  /home/julius/spack/opt/spack/linux-westmere/intel-oneapi-compilers-2025.3.1-m4ycooniq4edgknc2ywc2dlk4xgwp56l
+  2025.3.1
+  ==> Adding mvapich@4.0 cflags='-O3 -march=native' cxxflags='-O3 -march=native' fflags='-O3 -march=native' ~regcache+wrapperrpath build_system=autotools file_systems=auto netmod=ofi %oneapi@2025.3.1 to environment /home/julius/final/builds/08d7f303060e7166
+  ==> Adding intel-oneapi-mkl cflags='-O3 -march=native' cxxflags='-O3 -march=native' fflags='-O3 -march=native' ~ilp64~shared mpi_family=openmpi threads=none %oneapi@2025.3.1 to environment /home/julius/final/builds/08d7f303060e7166
+  [batch phase3] FAILED: Spack-Build fehlgeschlagen
+  --------------
+
+[startup_new 19/30]  uid=a71f578e9a9db691
+    openmpi@3.1.6 ~wrapper-rpath +romio ~rsh ~two_level_namespace vt=false +atomics ~pmi ~static schedulers=none legacylaunchers=true fabrics=ucx % gcc build_system=autotools ~bootstrap languages=c,c++,fortran +graphite nvptx=false +strip ~mold build_type=Release ~binutils cppflags="-DNDEBUG" cflags="-O3" cxxflags="-O3" ^ openblas build_system=cmake ~locking +pic ~dynamic_dispatch ~ipo build_type=Release ~fortran threads=openmp +shared consistent_fpcsr=false symbol_suffix=none
+  FAIL build failed
+  --- output ---
+  [spec]    openmpi@3.1.6 ~wrapper-rpath +romio ~rsh ~two_level_namespace vt=false +atomics ~pmi ~static schedulers=none legacylaunchers=true fabrics=ucx % gcc build_system=autotools ~bootstrap languages=c,c++,fortran +graphite nvptx=false +strip ~mold build_type=Release ~binutils cppflags="-DNDEBUG" cflags="-O3" cxxflags="-O3" ^ openblas build_system=cmake ~locking +pic ~dynamic_dispatch ~ipo build_type=Release ~fortran threads=openmp +shared consistent_fpcsr=false symbol_suffix=none
+  [env_dir] /home/julius/final/builds/a71f578e9a9db691
+  ==> Created independent environment in: /home/julius/final/builds/a71f578e9a9db691
+  ==> Activate with: spack env activate /home/julius/final/builds/a71f578e9a9db691
+  ==> Adding gcc~binutils~bootstrap+graphite~mold~nvptx+strip build_system=autotools build_type=Release languages='c,c++,fortran' to environment /home/julius/final/builds/a71f578e9a9db691
+  ==> Found no new compilers
+  ==> Compilers are defined in the following files:
+      /home/julius/.spack/packages.yaml
+  /home/julius/spack/opt/spack/linux-westmere/gcc-15.2.0-mbtu7linmknyrexln3xqsjxqq52pucnu
+  15.2.0
+  ==> Adding openmpi@3.1.6 cflags=-O3 cppflags=-DNDEBUG cxxflags=-O3 +atomics+legacylaunchers~pmi+romio~rsh~static~two_level_namespace~vt~wrapper-rpath fabrics=ucx schedulers=none %gcc@15.2.0 to environment /home/julius/final/builds/a71f578e9a9db691
+  ==> Adding openblas cflags=-O3 cppflags=-DNDEBUG cxxflags=-O3 ~consistent_fpcsr~dynamic_dispatch~fortran~ipo~locking+pic+shared build_system=cmake build_type=Release symbol_suffix=none threads=openmp %gcc@15.2.0 to environment /home/julius/final/builds/a71f578e9a9db691
+  [batch phase3] FAILED: Spack-Build fehlgeschlagen
+  --------------
+
+[startup_new 20/30]  uid=4dbe424dd440e1a2
+    mvapich@4.0 build_system=autotools wrapperrpath=true netmod=ofi file_systems=auto % intel-oneapi-compilers envmods=false cflags="-O3 -march=native" cxxflags="-O3 -march=native" ^ openblas ~bignuma ~dynamic_dispatch ~ilp64 +pic +locking build_type=Release +fortran +shared symbol_suffix=none
+  FAIL build failed
+  --- output ---
+  [spec]    mvapich@4.0 build_system=autotools wrapperrpath=true netmod=ofi file_systems=auto % intel-oneapi-compilers envmods=false cflags="-O3 -march=native" cxxflags="-O3 -march=native" ^ openblas ~bignuma ~dynamic_dispatch ~ilp64 +pic +locking build_type=Release +fortran +shared symbol_suffix=none
+  [env_dir] /home/julius/final/builds/4dbe424dd440e1a2
+  ==> Created independent environment in: /home/julius/final/builds/4dbe424dd440e1a2
+  ==> Activate with: spack env activate /home/julius/final/builds/4dbe424dd440e1a2
+  ==> Adding intel-oneapi-compilers~envmods to environment /home/julius/final/builds/4dbe424dd440e1a2
+  ==> Found no new compilers
+  ==> Compilers are defined in the following files:
+      /home/julius/.spack/packages.yaml
+  /home/julius/spack/opt/spack/linux-westmere/intel-oneapi-compilers-2025.3.1-m4ycooniq4edgknc2ywc2dlk4xgwp56l
+  2025.3.1
+  ==> Adding mvapich@4.0 cflags='-O3 -march=native' cxxflags='-O3 -march=native' +wrapperrpath build_system=autotools file_systems=auto netmod=ofi %oneapi@2025.3.1 to environment /home/julius/final/builds/4dbe424dd440e1a2
+  ==> Adding openblas cflags='-O3 -march=native' cxxflags='-O3 -march=native' ~bignuma~dynamic_dispatch+fortran~ilp64+locking+pic+shared build_type=Release symbol_suffix=none %oneapi@2025.3.1 to environment /home/julius/final/builds/4dbe424dd440e1a2
+  [batch phase3] FAILED: Spack-Build fehlgeschlagen
+  --------------
+
+[startup_new 21/30]  uid=e6b59ebefd2763c6
+    mvapich@4.0 build_system=autotools wrapperrpath=true threads=multiple netmod=ofi file_systems=auto % intel-oneapi-compilers envmods=true cppflags="-DNDEBUG" cflags="-O3" cxxflags="-O3" ^ openblas ~bignuma ~ilp64 +pic ~dynamic_dispatch ~ipo build_type=Release ~fortran +shared consistent_fpcsr=false symbol_suffix=none
+  FAIL build failed
+  --- output ---
+  [spec]    mvapich@4.0 build_system=autotools wrapperrpath=true threads=multiple netmod=ofi file_systems=auto % intel-oneapi-compilers envmods=true cppflags="-DNDEBUG" cflags="-O3" cxxflags="-O3" ^ openblas ~bignuma ~ilp64 +pic ~dynamic_dispatch ~ipo build_type=Release ~fortran +shared consistent_fpcsr=false symbol_suffix=none
+  [env_dir] /home/julius/final/builds/e6b59ebefd2763c6
+  ==> Created independent environment in: /home/julius/final/builds/e6b59ebefd2763c6
+  ==> Activate with: spack env activate /home/julius/final/builds/e6b59ebefd2763c6
+  ==> Adding intel-oneapi-compilers+envmods to environment /home/julius/final/builds/e6b59ebefd2763c6
+  ==> Found no new compilers
+  ==> Compilers are defined in the following files:
+      /home/julius/.spack/packages.yaml
+  /home/julius/spack/opt/spack/linux-westmere/intel-oneapi-compilers-2025.3.1-y2wblnddnjkgxd675ctim7nesvg4tdqb
+  2025.3.1
+  ==> Adding mvapich@4.0 cflags=-O3 cppflags=-DNDEBUG cxxflags=-O3 +wrapperrpath build_system=autotools file_systems=auto netmod=ofi threads=multiple %oneapi@2025.3.1 to environment /home/julius/final/builds/e6b59ebefd2763c6
+  ==> Adding openblas cflags=-O3 cppflags=-DNDEBUG cxxflags=-O3 ~bignuma~consistent_fpcsr~dynamic_dispatch~fortran~ilp64~ipo+pic+shared build_type=Release symbol_suffix=none %oneapi@2025.3.1 to environment /home/julius/final/builds/e6b59ebefd2763c6
+  [batch phase3] FAILED: Spack-Build fehlgeschlagen
+  --------------
+
+[startup_new 22/30]  uid=a74d9a4bb55d09f4
+    mvapich@4.0 wrapperrpath=false debug=false threads=multiple netmod=ofi file_systems=auto % intel-oneapi-compilers envmods=true cflags="-O3 -march=native" cxxflags="-O3 -march=native" ^ intel-oneapi-mkl ~cluster threads=none mpi_family=openmpi ~shared +envmods ~ilp64
+  FAIL build failed
+  --- output ---
+  [spec]    mvapich@4.0 wrapperrpath=false debug=false threads=multiple netmod=ofi file_systems=auto % intel-oneapi-compilers envmods=true cflags="-O3 -march=native" cxxflags="-O3 -march=native" ^ intel-oneapi-mkl ~cluster threads=none mpi_family=openmpi ~shared +envmods ~ilp64
+  [env_dir] /home/julius/final/builds/a74d9a4bb55d09f4
+  ==> Created independent environment in: /home/julius/final/builds/a74d9a4bb55d09f4
+  ==> Activate with: spack env activate /home/julius/final/builds/a74d9a4bb55d09f4
+  ==> Adding intel-oneapi-compilers+envmods to environment /home/julius/final/builds/a74d9a4bb55d09f4
+  ==> Found no new compilers
+  ==> Compilers are defined in the following files:
+      /home/julius/.spack/packages.yaml
+  /home/julius/spack/opt/spack/linux-westmere/intel-oneapi-compilers-2025.3.1-y2wblnddnjkgxd675ctim7nesvg4tdqb
+  2025.3.1
+  ==> Adding mvapich@4.0 cflags='-O3 -march=native' cxxflags='-O3 -march=native' ~debug~wrapperrpath file_systems=auto netmod=ofi threads=multiple %oneapi@2025.3.1 to environment /home/julius/final/builds/a74d9a4bb55d09f4
+  ==> Adding intel-oneapi-mkl cflags='-O3 -march=native' cxxflags='-O3 -march=native' ~cluster+envmods~ilp64~shared mpi_family=openmpi threads=none %oneapi@2025.3.1 to environment /home/julius/final/builds/a74d9a4bb55d09f4
+  [batch phase3] FAILED: Spack-Build fehlgeschlagen
+  --------------
+
+[startup_new 23/30]  uid=e86a12ad12b4937e
+    mvapich@4.0 build_system=autotools wrapperrpath=false threads=multiple debug=false % intel-oneapi-compilers envmods=false cflags="-O3 -ffast-math" cxxflags="-O3 -ffast-math" ^ openblas ~bignuma ~ilp64 ~pic ~dynamic_dispatch ~ipo build_type=Release ~fortran threads=openmp consistent_fpcsr=false symbol_suffix=none
+  FAIL build failed
+  --- output ---
+  [spec]    mvapich@4.0 build_system=autotools wrapperrpath=false threads=multiple debug=false % intel-oneapi-compilers envmods=false cflags="-O3 -ffast-math" cxxflags="-O3 -ffast-math" ^ openblas ~bignuma ~ilp64 ~pic ~dynamic_dispatch ~ipo build_type=Release ~fortran threads=openmp consistent_fpcsr=false symbol_suffix=none
+  [env_dir] /home/julius/final/builds/e86a12ad12b4937e
+  ==> Created independent environment in: /home/julius/final/builds/e86a12ad12b4937e
+  ==> Activate with: spack env activate /home/julius/final/builds/e86a12ad12b4937e
+  ==> Adding intel-oneapi-compilers~envmods to environment /home/julius/final/builds/e86a12ad12b4937e
+  ==> Found no new compilers
+  ==> Compilers are defined in the following files:
+      /home/julius/.spack/packages.yaml
+  /home/julius/spack/opt/spack/linux-westmere/intel-oneapi-compilers-2025.3.1-m4ycooniq4edgknc2ywc2dlk4xgwp56l
+  2025.3.1
+  ==> Adding mvapich@4.0 cflags='-O3 -ffast-math' cxxflags='-O3 -ffast-math' ~debug~wrapperrpath build_system=autotools threads=multiple %oneapi@2025.3.1 to environment /home/julius/final/builds/e86a12ad12b4937e
+  ==> Adding openblas cflags='-O3 -ffast-math' cxxflags='-O3 -ffast-math' ~bignuma~consistent_fpcsr~dynamic_dispatch~fortran~ilp64~ipo~pic build_type=Release symbol_suffix=none threads=openmp %oneapi@2025.3.1 to environment /home/julius/final/builds/e86a12ad12b4937e
+  [batch phase3] FAILED: Spack-Build fehlgeschlagen
+  --------------
+
+[startup_new 24/30]  uid=98cea2b22b803c2d
+    openmpi@3.1.6 ~wrapper-rpath ~rsh ~atomics +pmi ~fortran ~static vt=false ~romio fabrics=ucx % intel-oneapi-compilers envmods=false cflags="-O3 -march=native" cxxflags="-O3 -march=native" fflags="-O3 -march=native" ^ intel-oneapi-mkl ~cluster threads=none mpi_family=openmpi +envmods +gfortran ~shared ~ilp64
+  FAIL build failed
+  --- output ---
+  [spec]    openmpi@3.1.6 ~wrapper-rpath ~rsh ~atomics +pmi ~fortran ~static vt=false ~romio fabrics=ucx % intel-oneapi-compilers envmods=false cflags="-O3 -march=native" cxxflags="-O3 -march=native" fflags="-O3 -march=native" ^ intel-oneapi-mkl ~cluster threads=none mpi_family=openmpi +envmods +gfortran ~shared ~ilp64
+  [env_dir] /home/julius/final/builds/98cea2b22b803c2d
+  ==> Created independent environment in: /home/julius/final/builds/98cea2b22b803c2d
+  ==> Activate with: spack env activate /home/julius/final/builds/98cea2b22b803c2d
+  ==> Adding intel-oneapi-compilers~envmods to environment /home/julius/final/builds/98cea2b22b803c2d
+  ==> Found no new compilers
+  ==> Compilers are defined in the following files:
+      /home/julius/.spack/packages.yaml
+  /home/julius/spack/opt/spack/linux-westmere/intel-oneapi-compilers-2025.3.1-m4ycooniq4edgknc2ywc2dlk4xgwp56l
+  2025.3.1
+  ==> Adding openmpi@3.1.6 cflags='-O3 -march=native' cxxflags='-O3 -march=native' fflags='-O3 -march=native' ~atomics~fortran+pmi~romio~rsh~static~vt~wrapper-rpath fabrics=ucx %oneapi@2025.3.1 to environment /home/julius/final/builds/98cea2b22b803c2d
+  ==> Adding intel-oneapi-mkl cflags='-O3 -march=native' cxxflags='-O3 -march=native' fflags='-O3 -march=native' ~cluster+envmods+gfortran~ilp64~shared mpi_family=openmpi threads=none %oneapi@2025.3.1 to environment /home/julius/final/builds/98cea2b22b803c2d
+  [batch phase3] FAILED: Spack-Build fehlgeschlagen
+  --------------
+
+[startup_new 25/30]  uid=5ca59fec23279d88
+    openmpi@3.1.6 ~wrapper-rpath ~romio +rsh ~atomics ~static vt=false legacylaunchers=true +pmi % intel-oneapi-compilers envmods=true cflags="-O2 -fPIC" cxxflags="-O2 -fPIC" ^ intel-oneapi-mkl ~cluster threads=none mpi_family=openmpi +shared ~envmods ~ilp64
+  FAIL build failed
+  --- output ---
+  [spec]    openmpi@3.1.6 ~wrapper-rpath ~romio +rsh ~atomics ~static vt=false legacylaunchers=true +pmi % intel-oneapi-compilers envmods=true cflags="-O2 -fPIC" cxxflags="-O2 -fPIC" ^ intel-oneapi-mkl ~cluster threads=none mpi_family=openmpi +shared ~envmods ~ilp64
+  [env_dir] /home/julius/final/builds/5ca59fec23279d88
+  ==> Created independent environment in: /home/julius/final/builds/5ca59fec23279d88
+  ==> Activate with: spack env activate /home/julius/final/builds/5ca59fec23279d88
+  ==> Adding intel-oneapi-compilers+envmods to environment /home/julius/final/builds/5ca59fec23279d88
+  ==> Found no new compilers
+  ==> Compilers are defined in the following files:
+      /home/julius/.spack/packages.yaml
+  /home/julius/spack/opt/spack/linux-westmere/intel-oneapi-compilers-2025.3.1-y2wblnddnjkgxd675ctim7nesvg4tdqb
+  2025.3.1
+  ==> Adding openmpi@3.1.6 cflags='-O2 -fPIC' cxxflags='-O2 -fPIC' ~atomics+legacylaunchers+pmi~romio+rsh~static~vt~wrapper-rpath %oneapi@2025.3.1 to environment /home/julius/final/builds/5ca59fec23279d88
+  ==> Adding intel-oneapi-mkl cflags='-O2 -fPIC' cxxflags='-O2 -fPIC' ~cluster~envmods~ilp64+shared mpi_family=openmpi threads=none %oneapi@2025.3.1 to environment /home/julius/final/builds/5ca59fec23279d88
+  [batch phase3] FAILED: Spack-Build fehlgeschlagen
+  --------------
+
+[startup_new 26/30]  uid=3a5e11e28bc49fd5
+    openmpi@3.1.6 ~fortran ~romio vt=false ~atomics fabrics=ucx % intel-oneapi-compilers envmods=true cflags="-O3" cxxflags="-O3" ^ intel-oneapi-mkl mpi_family=openmpi ~cluster threads=none ~envmods ~gfortran ~shared
+  FAIL build failed
+  --- output ---
+  [spec]    openmpi@3.1.6 ~fortran ~romio vt=false ~atomics fabrics=ucx % intel-oneapi-compilers envmods=true cflags="-O3" cxxflags="-O3" ^ intel-oneapi-mkl mpi_family=openmpi ~cluster threads=none ~envmods ~gfortran ~shared
+  [env_dir] /home/julius/final/builds/3a5e11e28bc49fd5
+  ==> Created independent environment in: /home/julius/final/builds/3a5e11e28bc49fd5
+  ==> Activate with: spack env activate /home/julius/final/builds/3a5e11e28bc49fd5
+  ==> Adding intel-oneapi-compilers+envmods to environment /home/julius/final/builds/3a5e11e28bc49fd5
+  ==> Found no new compilers
+  ==> Compilers are defined in the following files:
+      /home/julius/.spack/packages.yaml
+  /home/julius/spack/opt/spack/linux-westmere/intel-oneapi-compilers-2025.3.1-y2wblnddnjkgxd675ctim7nesvg4tdqb
+  2025.3.1
+  ==> Adding openmpi@3.1.6 cflags=-O3 cxxflags=-O3 ~atomics~fortran~romio~vt fabrics=ucx %oneapi@2025.3.1 to environment /home/julius/final/builds/3a5e11e28bc49fd5
+  ==> Adding intel-oneapi-mkl cflags=-O3 cxxflags=-O3 ~cluster~envmods~gfortran~shared mpi_family=openmpi threads=none %oneapi@2025.3.1 to environment /home/julius/final/builds/3a5e11e28bc49fd5
+  [batch phase3] FAILED: Spack-Build fehlgeschlagen
+  --------------
+
+[startup_new 27/30]  uid=9cd26839caae7e97
+    openmpi@3.1.6 +wrapper-rpath ~romio schedulers=none ~two_level_namespace +pmi +fortran vt=false ~rsh legacylaunchers=true fabrics=ucx % gcc build_system=autotools +bootstrap languages=c,c++,fortran +graphite nvptx=false +strip ~mold build_type=Release +binutils cflags="-O3" cxxflags="-O3" ^ openblas build_system=cmake ~bignuma +locking ~ilp64 ~pic ~dynamic_dispatch ~ipo ~fortran threads=openmp build_type=Release
+  FAIL build failed
+  --- output ---
+  [spec]    openmpi@3.1.6 +wrapper-rpath ~romio schedulers=none ~two_level_namespace +pmi +fortran vt=false ~rsh legacylaunchers=true fabrics=ucx % gcc build_system=autotools +bootstrap languages=c,c++,fortran +graphite nvptx=false +strip ~mold build_type=Release +binutils cflags="-O3" cxxflags="-O3" ^ openblas build_system=cmake ~bignuma +locking ~ilp64 ~pic ~dynamic_dispatch ~ipo ~fortran threads=openmp build_type=Release
+  [env_dir] /home/julius/final/builds/9cd26839caae7e97
+  ==> Created independent environment in: /home/julius/final/builds/9cd26839caae7e97
+  ==> Activate with: spack env activate /home/julius/final/builds/9cd26839caae7e97
+  ==> Adding gcc+binutils+bootstrap+graphite~mold~nvptx+strip build_system=autotools build_type=Release languages='c,c++,fortran' to environment /home/julius/final/builds/9cd26839caae7e97
+  ==> Found no new compilers
+  ==> Compilers are defined in the following files:
+      /home/julius/.spack/packages.yaml
+  /home/julius/spack/opt/spack/linux-westmere/gcc-15.2.0-wjpey3gyzp73pp3j7mz4xa3a4dbker2s
+  15.2.0
+  ==> Adding openmpi@3.1.6 cflags=-O3 cxxflags=-O3 +fortran+legacylaunchers+pmi~romio~rsh~two_level_namespace~vt+wrapper-rpath fabrics=ucx schedulers=none %gcc@15.2.0 to environment /home/julius/final/builds/9cd26839caae7e97
+  ==> Adding openblas cflags=-O3 cxxflags=-O3 ~bignuma~dynamic_dispatch~fortran~ilp64~ipo+locking~pic build_system=cmake build_type=Release threads=openmp %gcc@15.2.0 to environment /home/julius/final/builds/9cd26839caae7e97
+  [batch phase3] FAILED: Spack-Build fehlgeschlagen
+  --------------
+
+[startup_new 28/30]  uid=a166a86f4704f133
+    mvapich@4.0 build_system=autotools regcache=false debug=false netmod=ofi wrapperrpath=true % intel-oneapi-compilers cflags="-O3" cxxflags="-O3" ^ intel-oneapi-mkl ~cluster ~ilp64 threads=none mpi_family=openmpi +envmods
+  FAIL build failed
+  --- output ---
+  [spec]    mvapich@4.0 build_system=autotools regcache=false debug=false netmod=ofi wrapperrpath=true % intel-oneapi-compilers cflags="-O3" cxxflags="-O3" ^ intel-oneapi-mkl ~cluster ~ilp64 threads=none mpi_family=openmpi +envmods
+  [env_dir] /home/julius/final/builds/a166a86f4704f133
+  ==> Created independent environment in: /home/julius/final/builds/a166a86f4704f133
+  ==> Activate with: spack env activate /home/julius/final/builds/a166a86f4704f133
+  ==> Adding intel-oneapi-compilers to environment /home/julius/final/builds/a166a86f4704f133
+  ==> Found no new compilers
+  ==> Compilers are defined in the following files:
+      /home/julius/.spack/packages.yaml
+  /home/julius/spack/opt/spack/linux-westmere/intel-oneapi-compilers-2025.3.1-y2wblnddnjkgxd675ctim7nesvg4tdqb
+  2025.3.1
+  ==> Adding mvapich@4.0 cflags=-O3 cxxflags=-O3 ~debug~regcache+wrapperrpath build_system=autotools netmod=ofi %oneapi@2025.3.1 to environment /home/julius/final/builds/a166a86f4704f133
+  ==> Adding intel-oneapi-mkl cflags=-O3 cxxflags=-O3 ~cluster+envmods~ilp64 mpi_family=openmpi threads=none %oneapi@2025.3.1 to environment /home/julius/final/builds/a166a86f4704f133
+  [batch phase3] FAILED: Spack-Build fehlgeschlagen
+  --------------
+
+[startup_new 29/30]  uid=42b86071f4e87d99
+    mpich +hwloc +fortran +hydra ~verbs netmod=ofi device=ch4 romio=true % gcc build_system=autotools ~bootstrap ~graphite nvptx=false ~strip ~mold build_type=Release cflags="-O3 -march=native" cxxflags="-O3 -march=native" ^ openblas build_system=cmake ~bignuma +locking ~ilp64 ~pic ~dynamic_dispatch ~ipo +fortran threads=openmp +shared consistent_fpcsr=false symbol_suffix=none
+  FAIL build failed
+  --- output ---
+  [spec]    mpich +hwloc +fortran +hydra ~verbs netmod=ofi device=ch4 romio=true % gcc build_system=autotools ~bootstrap ~graphite nvptx=false ~strip ~mold build_type=Release cflags="-O3 -march=native" cxxflags="-O3 -march=native" ^ openblas build_system=cmake ~bignuma +locking ~ilp64 ~pic ~dynamic_dispatch ~ipo +fortran threads=openmp +shared consistent_fpcsr=false symbol_suffix=none
+  [env_dir] /home/julius/final/builds/42b86071f4e87d99
+  ==> Created independent environment in: /home/julius/final/builds/42b86071f4e87d99
+  ==> Activate with: spack env activate /home/julius/final/builds/42b86071f4e87d99
+  ==> Adding gcc~bootstrap~graphite~mold~nvptx~strip build_system=autotools build_type=Release to environment /home/julius/final/builds/42b86071f4e87d99
+  ==> Found no new compilers
+  ==> Compilers are defined in the following files:
+      /home/julius/.spack/packages.yaml
+  /home/julius/spack/opt/spack/linux-westmere/gcc-15.2.0-mgw2ihlfqybk35646366mhh4rqkuezwl
+  15.2.0
+  ==> Adding mpich cflags='-O3 -march=native' cxxflags='-O3 -march=native' +fortran+hwloc+hydra+romio~verbs device=ch4 netmod=ofi %gcc@15.2.0 to environment /home/julius/final/builds/42b86071f4e87d99
+  ==> Adding openblas cflags='-O3 -march=native' cxxflags='-O3 -march=native' ~bignuma~consistent_fpcsr~dynamic_dispatch+fortran~ilp64~ipo+locking~pic+shared build_system=cmake symbol_suffix=none threads=openmp %gcc@15.2.0 to environment /home/julius/final/builds/42b86071f4e87d99
+  [batch phase3] FAILED: Spack-Build fehlgeschlagen
+  --------------
+
+[startup_new 30/30]  uid=46952e261cc43bf3
+    mvapich@4.0 build_system=autotools regcache=true threads=multiple debug=false % intel-oneapi-compilers envmods=true cflags="-O2" cxxflags="-O2" ^ intel-oneapi-mkl ~cluster threads=openmp mpi_family=openmpi ~envmods +gfortran +shared ~ilp64
+  FAIL build failed
+  --- output ---
+  [spec]    mvapich@4.0 build_system=autotools regcache=true threads=multiple debug=false % intel-oneapi-compilers envmods=true cflags="-O2" cxxflags="-O2" ^ intel-oneapi-mkl ~cluster threads=openmp mpi_family=openmpi ~envmods +gfortran +shared ~ilp64
+  [env_dir] /home/julius/final/builds/46952e261cc43bf3
+  ==> Created independent environment in: /home/julius/final/builds/46952e261cc43bf3
+  ==> Activate with: spack env activate /home/julius/final/builds/46952e261cc43bf3
+  ==> Adding intel-oneapi-compilers+envmods to environment /home/julius/final/builds/46952e261cc43bf3
+  ==> Found no new compilers
+  ==> Compilers are defined in the following files:
+      /home/julius/.spack/packages.yaml
+  /home/julius/spack/opt/spack/linux-westmere/intel-oneapi-compilers-2025.3.1-y2wblnddnjkgxd675ctim7nesvg4tdqb
+  2025.3.1
+  ==> Adding mvapich@4.0 cflags=-O2 cxxflags=-O2 ~debug+regcache build_system=autotools threads=multiple %oneapi@2025.3.1 to environment /home/julius/final/builds/46952e261cc43bf3
+  ==> Adding intel-oneapi-mkl cflags=-O2 cxxflags=-O2 ~cluster~envmods+gfortran~ilp64+shared mpi_family=openmpi threads=openmp %oneapi@2025.3.1 to environment /home/julius/final/builds/46952e261cc43bf3
+  [batch phase3] FAILED: Spack-Build fehlgeschlagen
+  --------------
+
+[iter 1/30  ok=7]  uid=454c7ba8ace54afa
+    mpich +hwloc +vci pci=false +hydra ~verbs device=ch4 netmod=ucx wrapperrpath=false romio=true pmi=pmi2 % intel-oneapi-compilers envmods=true cflags="-O2 -fPIC" cxxflags="-O2 -fPIC" ^ intel-oneapi-mkl +shared threads=openmp mpi_family=mpich +envmods ~gfortran
+  FAIL build failed
+  --- output ---
+  [spec]    mpich +hwloc +vci pci=false +hydra ~verbs device=ch4 netmod=ucx wrapperrpath=false romio=true pmi=pmi2 % intel-oneapi-compilers envmods=true cflags="-O2 -fPIC" cxxflags="-O2 -fPIC" ^ intel-oneapi-mkl +shared threads=openmp mpi_family=mpich +envmods ~gfortran
+  [env_dir] /home/julius/final/builds/454c7ba8ace54afa
+  ==> Created independent environment in: /home/julius/final/builds/454c7ba8ace54afa
+  ==> Activate with: spack env activate /home/julius/final/builds/454c7ba8ace54afa
+  ==> Adding intel-oneapi-compilers+envmods to environment /home/julius/final/builds/454c7ba8ace54afa
+  ==> Found no new compilers
+  ==> Compilers are defined in the following files:
+      /home/julius/.spack/packages.yaml
+  /home/julius/spack/opt/spack/linux-westmere/intel-oneapi-compilers-2025.3.1-y2wblnddnjkgxd675ctim7nesvg4tdqb
+  2025.3.1
+  ==> Adding mpich cflags='-O2 -fPIC' cxxflags='-O2 -fPIC' +hwloc+hydra~pci+romio+vci~verbs~wrapperrpath device=ch4 netmod=ucx pmi=pmi2 %oneapi@2025.3.1 to environment /home/julius/final/builds/454c7ba8ace54afa
+  ==> Adding intel-oneapi-mkl cflags='-O2 -fPIC' cxxflags='-O2 -fPIC' +envmods~gfortran+shared mpi_family=mpich threads=openmp %oneapi@2025.3.1 to environment /home/julius/final/builds/454c7ba8ace54afa
+  [batch phase3] FAILED: Spack-Build fehlgeschlagen
+  --------------
+
+[iter 2/30  ok=7]  uid=2a943cc7e593f553
+    mpich ~hwloc +hydra +vci +fortran pci=false device=ch4 netmod=ofi wrapperrpath=false romio=false % gcc build_system=autotools +bootstrap languages=c,c++,fortran ~graphite nvptx=false ~strip ~mold build_type=Release +binutils cflags="-O3" cxxflags="-O3" fflags="-O3" ^ openblas ~bignuma ~dynamic_dispatch ~ipo build_type=Release ~fortran threads=openmp +shared consistent_fpcsr=false symbol_suffix=none
+   OK   score=0.000  build=428.5s  hpl=32.245 Gflops
+
+[iter 3/30  ok=8]  uid=d6e794ee5afc0d57
+    mpich pci=false ~verbs device=ch4 netmod=ucx wrapperrpath=false pmi=pmi2 % intel-oneapi-compilers envmods=false cflags="-O3 -march=native" cxxflags="-O3 -march=native" fflags="-O3 -march=native" ^ intel-oneapi-mkl ~cluster threads=openmp mpi_family=mpich ~gfortran +envmods ~ilp64
+   OK   score=0.000  build=776.3s  hpl=96.241 Gflops
+
+[iter 4/30  ok=9]  uid=7484b308a4f17821
+    mpich +hwloc +vci pci=true +hydra ~verbs device=ch4 netmod=ofi wrapperrpath=false romio=false pmi=pmi2 % intel-oneapi-compilers envmods=true cppflags="-DNDEBUG" cflags="-O3" cxxflags="-O3" ^ openblas ~bignuma ~locking ~ilp64 +pic ~dynamic_dispatch ~ipo threads=openmp build_type=Release
+  FAIL build failed
+  --- output ---
+  [spec]    mpich +hwloc +vci pci=true +hydra ~verbs device=ch4 netmod=ofi wrapperrpath=false romio=false pmi=pmi2 % intel-oneapi-compilers envmods=true cppflags="-DNDEBUG" cflags="-O3" cxxflags="-O3" ^ openblas ~bignuma ~locking ~ilp64 +pic ~dynamic_dispatch ~ipo threads=openmp build_type=Release
+  [env_dir] /home/julius/final/builds/7484b308a4f17821
+slurmstepd-west6: error: *** STEP 196564.0 ON west6 CANCELLED AT 2026-06-14T06:16:34 DUE TO TIME LIMIT ***
+srun: Job step aborted: Waiting up to 32 seconds for job step to finish.
+slurmstepd-west6: error: *** JOB 196564 ON west6 CANCELLED AT 2026-06-14T06:16:34 DUE TO TIME LIMIT ***
+  ==> Created indepesrun: got SIGCONT
+srun: forcing job termination
+srun: error: west6: task 0: Terminated
